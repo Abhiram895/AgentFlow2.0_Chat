@@ -1,0 +1,121 @@
+Script started on 2025-03-20 16:46:09+00:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="120" LINES="30"]
+[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mgit config --global user.name "Your Name"[27m
+[7mgit config --global user.email "your_email@example.com"[27m
+[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cexit[K
+[K
+[K[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit config --global user.name "Your Name"
+git config --global user.email "your_email@example.com"
+[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1P.com"[1P.com"[1P.com"[1P.com"[1P.com"[1P.com"[1P.com"[1P.com"[1P.com"[1P.com"[1P.com"[1P.com"[1P.com"[1P.com"[1P.com"[1P.com"[1P.com"[1P.com"s.com"r.com"i.com"v.com"e.com"n.com"k.com"a.com"t.com"a.com"[C.com"v.com"a.com"d.com"a.com"p.com"@.com"t.com"i.com"g.com"e.com"r.com"a.com"n.com"a.com"l.com"y.com"t.com"i.com"c.com"s.com"[C.com"c.com"o.com"m.com"[C[C[C[C[1P"[1P"[1P"[1P"[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"[1P"A"b"h"i"r"a"m"8"9"5"[C
+[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004l[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mmkdir my_project[27m
+[7mcd my_project[27m
+[7mgit init[27m
+[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cmkdir my_project
+cd my_project
+git init
+[A
+[?2004l[33mhint: Using 'master' as the name for the initial branch. This default branch name[m
+[33mhint: is subject to change. To configure the initial branch name to use in all[m
+[33mhint: of your new repositories, which will suppress this warning, call:[m
+[33mhint: [m
+[33mhint: 	git config --global init.defaultBranch <name>[m
+[33mhint: [m
+[33mhint: Names commonly chosen instead of 'master' are 'main', 'trunk' and[m
+[33mhint: 'development'. The just-created branch can be renamed via this command:[m
+[33mhint: [m
+[33mhint: 	git branch -m <name>[m
+Initialized empty Git repository in /home/abhiram/my_project/.git/
+[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mgit init -b master[27mgit init -b master[7mgit config --global init.defaultBranch main[27m[1Pgit config --global init.defaultBranch mai[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[7mgit config --global init.defaultBranch main[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit config --global init.defaultBranch main
+[?2004l[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mgit branch[27mgit branch
+[?2004l[?1h=[K[?1l>[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mgit branch -m main[27mgit branch -m main
+[?2004l[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ ^C[?2004l[?2004h[?2004l
+[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mecho "Hello Git" > file.txt[27mecho "Hello Git" > file.txt
+[?2004l[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mgit status[27mgit status
+[?2004lOn branch main
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31mfile.txt[m
+
+nothing added to commit but untracked files present (use "git add" to track)
+[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mgit add file.txt[27mgit add file.txt
+[?2004l[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mgit commit -m "Initial commit"[27mgit commit -m "Initial commit"
+[?2004l[main (root-commit) 6e12f78] Initial commit
+ 1 file changed, 1 insertion(+)
+ create mode 100644 file.txt
+[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mgit log --oneline[27mgit log --oneline
+[?2004l[?1h=[33m6e12f78[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m Initial commit[m
+[K[?1l>[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mtouch file1.txt file2.txt file3.txt[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ctouch file1.txt file2.txt file3.txt
+[?2004l[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mgit add .[27mgit add .
+[?2004l[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mgit commit -m "Added multiple files"[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit commit -m "Added multiple files"
+[?2004l[main 75d562a] Added multiple files
+ 3 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 file1.txt
+ create mode 100644 file2.txt
+ create mode 100644 file3.txt
+[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mgit branch feature-branch[27mgit branch feature-branch
+[?2004l[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mgit checkout feature-branch[27mgit checkout feature-branch
+[?2004lSwitched to branch 'feature-branch'
+[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mgit checkout -b new-feature[27mgit checkout -b new-feature
+[?2004lSwitched to a new branch 'new-feature'
+[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mecho "New feature" >> file.txt[27m
+[7mgit add file.txt[27m
+[7mgit commit -m "Added new feature"[27m
+[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cecho "New feature" >> file.txt
+git add file.txt
+git commit -m "Added new feature"
+[A
+[?2004l[new-feature 5a62bb1] Added new feature
+ 1 file changed, 1 insertion(+)
+[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mgit checkout main[27mgit checkout main
+[?2004lSwitched to branch 'main'
+[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mgit merge new-feature[27mgit merge new-feature
+[?2004lUpdating 75d562a..5a62bb1
+Fast-forward
+ file.txt | 1 [32m+[m
+ 1 file changed, 1 insertion(+)
+[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mgit branch -d new-feature[27mgit branch -d new-feature
+[?2004lDeleted branch new-feature (was 5a62bb1).
+[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mgit status[27mgit status
+[?2004lOn branch main
+nothing to commit, working tree clean
+[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mgit checkout -- file.txt[27mgit checkout -- file.txt
+[?2004l[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mgit reset file.txt[27mgit reset file.txt
+[?2004l[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mgit reset --soft HEAD~1[27mgit reset --soft HEAD~1
+[?2004l[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mgit reset --hard HEAD~1[27mgit reset --hard HEAD~1
+[?2004lHEAD is now at 6e12f78 Initial commit
+[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mgit remote add origin https://github.com/yourusername/my_project.git[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgit remote add origin https://github.com/yourusername/my_project.git
+[?2004l[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mgit push -u origin main[27mgit push -u origin main
+[?2004lUsername for 'https://github.com': Abhiram895
+Password for 'https://Abhiram895@github.com': 
+remote: Support for password authentication was removed on August 13, 2021.
+remote: Please see https://docs.github.com/get-started/getting-started-with-git/about-remote-repositories#cloning-with-https-urls for information on currently recommended modes of authentication.
+fatal: Authentication failed for 'https://github.com/yourusername/my_project.git/'
+[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ Tiger[K[K[K[K[K[7mgit fetch origin[27mgit fetch origin
+[?2004lUsername for 'https://github.com': Abhiram895
+Password for 'https://Abhiram895@github.com': 
+remote: Support for password authentication was removed on August 13, 2021.
+remote: Please see https://docs.github.com/get-started/getting-started-with-git/about-remote-repositories#cloning-with-https-urls for information on currently recommended modes of authentication.
+fatal: Authentication failed for 'https://github.com/yourusername/my_project.git/'
+[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ git fetch origin
+[?2004lUsername for 'https://github.com': Abhiram895
+Password for 'https://Abhiram895@github.com': 
+remote: Repository not found.
+fatal: repository 'https://github.com/yourusername/my_project.git/' not found
+[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mgit push -u origin main[27mgit push -u origin main
+[?2004lUsername for 'https://github.com': Abhiram895
+Password for 'https://Abhiram895@github.com': 
+remote: Support for password authentication was removed on August 13, 2021.
+remote: Please see https://docs.github.com/get-started/getting-started-with-git/about-remote-repositories#cloning-with-https-urls for information on currently recommended modes of authentication.
+fatal: Authentication failed for 'https://github.com/yourusername/my_project.git/'
+[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ [7mgit pull origin main[27mgit pull origin main
+[?2004lUsername for 'https://github.com': Abhiram895
+Password for 'https://Abhiram895@github.com': 
+remote: Repository not found.
+fatal: repository 'https://github.com/yourusername/my_project.git/' not found
+[?2004h]0;abhiram@TIGER06666: ~/my_project[01;32mabhiram@TIGER06666[00m:[01;34m~/my_project[00m$ exit
+[?2004lexit
+
+Script done on 2025-03-20 17:11:59+00:00 [COMMAND_EXIT_CODE="1"]

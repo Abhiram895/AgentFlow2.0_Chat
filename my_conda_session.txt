@@ -1,0 +1,1746 @@
+Script started on 2025-03-21 05:16:32+00:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="120" LINES="30"]
+[?2004h(base) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda info[27mconda info
+[?2004l
+     active environment : base
+    active env location : /home/abhiram/conda
+            shell level : 1
+       user config file : /home/abhiram/.condarc
+ populated config files : /home/abhiram/conda/.condarc
+          conda version : 24.11.3
+    conda-build version : not installed
+         python version : 3.12.9.final.0
+                 solver : libmamba (default)
+       virtual packages : __archspec=1=skylake
+                          __conda=24.11.3=0
+                          __glibc=2.39=0
+                          __linux=5.15.167.4=0
+                          __unix=0=0
+       base environment : /home/abhiram/conda  (writable)
+      conda av data dir : /home/abhiram/conda/etc/conda
+  conda av metadata url : None
+           channel URLs : https://conda.anaconda.org/conda-forge/linux-64
+                          https://conda.anaconda.org/conda-forge/noarch
+          package cache : /home/abhiram/conda/pkgs
+                          /home/abhiram/.conda/pkgs
+       envs directories : /home/abhiram/conda/envs
+                          /home/abhiram/.conda/envs
+               platform : linux-64
+             user-agent : conda/24.11.3 requests/2.32.3 CPython/3.12.9 Linux/5.15.167.4-microsoft-standard-WSL2 ubuntu/24.04.1 glibc/2.39 solver/libmamba conda-libmamba-solver/24.9.0 libmambapy/1.5.12
+                UID:GID : 1000:1000
+             netrc file : None
+           offline mode : False
+
+[?2004h(base) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda init[27mconda init
+[?2004lno change     /home/abhiram/conda/condabin/conda
+no change     /home/abhiram/conda/bin/conda
+no change     /home/abhiram/conda/bin/conda-env
+no change     /home/abhiram/conda/bin/activate
+no change     /home/abhiram/conda/bin/deactivate
+no change     /home/abhiram/conda/etc/profile.d/conda.sh
+no change     /home/abhiram/conda/etc/fish/conf.d/conda.fish
+no change     /home/abhiram/conda/shell/condabin/Conda.psm1
+no change     /home/abhiram/conda/shell/condabin/conda-hook.ps1
+no change     /home/abhiram/conda/lib/python3.12/site-packages/xontrib/conda.xsh
+no change     /home/abhiram/conda/etc/profile.d/conda.csh
+no change     /home/abhiram/.bashrc
+No action taken.
+[?2004h(base) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda create --name my_env python=3.10 -y[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cconda create --name my_env python=3.10 -y
+[?2004lChannels:
+ - conda-forge
+Platform: linux-64
+Collecting package metadata (repodata.json): - \ | / - \ done
+Solving environment: / - done
+
+
+==> WARNING: A newer version of conda exists. <==
+    current version: 24.11.3
+    latest version: 25.1.1
+
+Please update conda by running
+
+    $ conda update -n base -c conda-forge conda
+
+
+
+## Package Plan ##
+
+  environment location: /home/abhiram/conda/envs/my_env
+
+  added / updated specs:
+    - python=3.10
+
+
+The following NEW packages will be INSTALLED:
+
+  _libgcc_mutex      conda-forge/linux-64::_libgcc_mutex-0.1-conda_forge 
+  _openmp_mutex      conda-forge/linux-64::_openmp_mutex-4.5-2_gnu 
+  bzip2              conda-forge/linux-64::bzip2-1.0.8-h4bc722e_7 
+  ca-certificates    conda-forge/linux-64::ca-certificates-2025.1.31-hbcca054_0 
+  ld_impl_linux-64   conda-forge/linux-64::ld_impl_linux-64-2.43-h712a8e2_4 
+  libffi             conda-forge/linux-64::libffi-3.4.6-h2dba641_0 
+  libgcc             conda-forge/linux-64::libgcc-14.2.0-h767d61c_2 
+  libgcc-ng          conda-forge/linux-64::libgcc-ng-14.2.0-h69a702a_2 
+  libgomp            conda-forge/linux-64::libgomp-14.2.0-h767d61c_2 
+  liblzma            conda-forge/linux-64::liblzma-5.6.4-hb9d3cd8_0 
+  libnsl             conda-forge/linux-64::libnsl-2.0.1-hd590300_0 
+  libsqlite          conda-forge/linux-64::libsqlite-3.49.1-hee588c1_2 
+  libuuid            conda-forge/linux-64::libuuid-2.38.1-h0b41bf4_0 
+  libxcrypt          conda-forge/linux-64::libxcrypt-4.4.36-hd590300_1 
+  libzlib            conda-forge/linux-64::libzlib-1.3.1-hb9d3cd8_2 
+  ncurses            conda-forge/linux-64::ncurses-6.5-h2d0b736_3 
+  openssl            conda-forge/linux-64::openssl-3.4.1-h7b32b05_0 
+  pip                conda-forge/noarch::pip-25.0.1-pyh8b19718_0 
+  python             conda-forge/linux-64::python-3.10.16-he725a3c_1_cpython 
+  readline           conda-forge/linux-64::readline-8.2-h8c095d6_2 
+  setuptools         conda-forge/noarch::setuptools-75.8.2-pyhff2d567_0 
+  tk                 conda-forge/linux-64::tk-8.6.13-noxft_h4845f30_101 
+  tzdata             conda-forge/noarch::tzdata-2025a-h78e105d_0 
+  wheel              conda-forge/noarch::wheel-0.45.1-pyhd8ed1ab_1 
+
+
+
+Downloading and Extracting Packages:
+
+Preparing transaction: - done
+Verifying transaction: | / - \ | / - done
+Executing transaction: | / - \ | / - \ | / - \ | / - \ | / done
+#
+# To activate this environment, use
+#
+#     $ conda activate my_env
+#
+# To deactivate an active environment, use
+#
+#     $ conda deactivate
+
+[?2004h(base) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda activate my_env[27mconda activate my_env
+[?2004l[?2004h(my_env) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda env list[27mconda env list
+[?2004l
+# conda environments:
+#
+base                   /home/abhiram/conda
+my_env               * /home/abhiram/conda/envs/my_env
+
+[?2004h(my_env) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda search numpy[27mconda search numpy
+[?2004lLoading channels: - \ | / - \ | / - \ | / - \ | / - \ | / - \ done
+# Name                       Version           Build  Channel             
+numpy                          1.7.2 py27_blas_openblas_201  conda-forge         
+numpy                          1.7.2 py27_blas_openblas_202  conda-forge         
+numpy                          1.7.2 py34_blas_openblas_202  conda-forge         
+numpy                          1.8.2 py27_blas_openblas_200  conda-forge         
+numpy                          1.8.2 py27_blas_openblas_201  conda-forge         
+numpy                          1.8.2 py34_blas_openblas_200  conda-forge         
+numpy                          1.8.2 py34_blas_openblas_201  conda-forge         
+numpy                          1.8.2 py35_blas_openblas_200  conda-forge         
+numpy                          1.8.2 py35_blas_openblas_201  conda-forge         
+numpy                          1.8.2 py36_blas_openblas_200  conda-forge         
+numpy                          1.8.2 py36_blas_openblas_201  conda-forge         
+numpy                          1.9.3 py27_blas_openblas_200  conda-forge         
+numpy                          1.9.3 py27_blas_openblas_201  conda-forge         
+numpy                          1.9.3 py27_blas_openblas_202  conda-forge         
+numpy                          1.9.3 py27_blas_openblas_203  conda-forge         
+numpy                          1.9.3 py27_blas_openblash1522bff_1006  conda-forge         
+numpy                          1.9.3 py27_blas_openblash1522bff_1007  conda-forge         
+numpy                          1.9.3 py27_blas_openblash1522bff_1207  conda-forge         
+numpy                          1.9.3 py27_blas_openblashb06ca3d_207  conda-forge         
+numpy                          1.9.3 py27_blas_openblashb06ca3d_6  conda-forge         
+numpy                          1.9.3 py27_blas_openblashb06ca3d_7  conda-forge         
+numpy                          1.9.3 py27_blas_openblashd3ea46f_205  conda-forge         
+numpy                          1.9.3 py27_blas_openblashd3ea46f_206  conda-forge         
+numpy                          1.9.3 py27h8b7e671_1208  conda-forge         
+numpy                          1.9.3 py27he5ce36f_1209  conda-forge         
+numpy                          1.9.3 py34_blas_openblas_200  conda-forge         
+numpy                          1.9.3 py34_blas_openblas_201  conda-forge         
+numpy                          1.9.3 py34_blas_openblas_202  conda-forge         
+numpy                          1.9.3 py34_blas_openblas_203  conda-forge         
+numpy                          1.9.3 py35_blas_openblas_200  conda-forge         
+numpy                          1.9.3 py35_blas_openblas_201  conda-forge         
+numpy                          1.9.3 py35_blas_openblas_202  conda-forge         
+numpy                          1.9.3 py35_blas_openblas_203  conda-forge         
+numpy                          1.9.3 py35_blas_openblashd3ea46f_205  conda-forge         
+numpy                          1.9.3 py35_blas_openblashd3ea46f_206  conda-forge         
+numpy                          1.9.3 py36_blas_openblas_200  conda-forge         
+numpy                          1.9.3 py36_blas_openblas_201  conda-forge         
+numpy                          1.9.3 py36_blas_openblas_202  conda-forge         
+numpy                          1.9.3 py36_blas_openblas_203  conda-forge         
+numpy                          1.9.3 py36_blas_openblash1522bff_1006  conda-forge         
+numpy                          1.9.3 py36_blas_openblash1522bff_1007  conda-forge         
+numpy                          1.9.3 py36_blas_openblash1522bff_1207  conda-forge         
+numpy                          1.9.3 py36_blas_openblashb06ca3d_207  conda-forge         
+numpy                          1.9.3 py36_blas_openblashb06ca3d_6  conda-forge         
+numpy                          1.9.3 py36_blas_openblashb06ca3d_7  conda-forge         
+numpy                          1.9.3 py36_blas_openblashd3ea46f_205  conda-forge         
+numpy                          1.9.3 py36_blas_openblashd3ea46f_206  conda-forge         
+numpy                          1.9.3 py36h8b7e671_1208  conda-forge         
+numpy                          1.9.3 py36he5ce36f_1209  conda-forge         
+numpy                          1.9.3 py37_blas_openblash1522bff_1006  conda-forge         
+numpy                          1.9.3 py37_blas_openblash1522bff_1007  conda-forge         
+numpy                          1.9.3 py37_blas_openblash1522bff_1207  conda-forge         
+numpy                          1.9.3 py37_blas_openblashb06ca3d_207  conda-forge         
+numpy                          1.9.3 py37_blas_openblashb06ca3d_6  conda-forge         
+numpy                          1.9.3 py37_blas_openblashb06ca3d_7  conda-forge         
+numpy                          1.9.3 py37_blas_openblashd3ea46f_206  conda-forge         
+numpy                          1.9.3 py37h8b7e671_1208  conda-forge         
+numpy                          1.9.3 py37he5ce36f_1209  conda-forge         
+numpy                         1.10.4 py27_blas_openblas_200  conda-forge         
+numpy                         1.10.4 py27_blas_openblas_201  conda-forge         
+numpy                         1.10.4 py27_blas_openblas_202  conda-forge         
+numpy                         1.10.4 py27_blas_openblas_203  conda-forge         
+numpy                         1.10.4 py27_blas_openblas_204  conda-forge         
+numpy                         1.10.4 py27_blas_openblas_205  conda-forge         
+numpy                         1.10.4 py34_blas_openblas_200  conda-forge         
+numpy                         1.10.4 py34_blas_openblas_201  conda-forge         
+numpy                         1.10.4 py34_blas_openblas_202  conda-forge         
+numpy                         1.10.4 py34_blas_openblas_203  conda-forge         
+numpy                         1.10.4 py34_blas_openblas_204  conda-forge         
+numpy                         1.10.4 py34_blas_openblas_205  conda-forge         
+numpy                         1.10.4 py35_blas_openblas_200  conda-forge         
+numpy                         1.10.4 py35_blas_openblas_201  conda-forge         
+numpy                         1.10.4 py35_blas_openblas_202  conda-forge         
+numpy                         1.10.4 py35_blas_openblas_203  conda-forge         
+numpy                         1.10.4 py35_blas_openblas_204  conda-forge         
+numpy                         1.10.4 py35_blas_openblas_205  conda-forge         
+numpy                         1.10.4 py36_blas_openblas_205  conda-forge         
+numpy                         1.11.0 py27_blas_openblas_200  conda-forge         
+numpy                         1.11.0 py27_blas_openblas_201  conda-forge         
+numpy                         1.11.0 py34_blas_openblas_200  conda-forge         
+numpy                         1.11.0 py34_blas_openblas_201  conda-forge         
+numpy                         1.11.0 py35_blas_openblas_200  conda-forge         
+numpy                         1.11.0 py35_blas_openblas_201  conda-forge         
+numpy                         1.11.1 py27_blas_openblas_200  conda-forge         
+numpy                         1.11.1 py27_blas_openblas_201  conda-forge         
+numpy                         1.11.1 py27_blas_openblas_202  conda-forge         
+numpy                         1.11.1 py34_blas_openblas_200  conda-forge         
+numpy                         1.11.1 py34_blas_openblas_201  conda-forge         
+numpy                         1.11.1 py34_blas_openblas_202  conda-forge         
+numpy                         1.11.1 py35_blas_openblas_200  conda-forge         
+numpy                         1.11.1 py35_blas_openblas_201  conda-forge         
+numpy                         1.11.1 py35_blas_openblas_202  conda-forge         
+numpy                         1.11.2 py27_blas_openblas_200  conda-forge         
+numpy                         1.11.2 py27_blas_openblas_201  conda-forge         
+numpy                         1.11.2 py27_blas_openblas_202  conda-forge         
+numpy                         1.11.2 py34_blas_openblas_200  conda-forge         
+numpy                         1.11.2 py34_blas_openblas_201  conda-forge         
+numpy                         1.11.2 py34_blas_openblas_202  conda-forge         
+numpy                         1.11.2 py35_blas_openblas_200  conda-forge         
+numpy                         1.11.2 py35_blas_openblas_201  conda-forge         
+numpy                         1.11.2 py35_blas_openblas_202  conda-forge         
+numpy                         1.11.3 py27_blas_openblas_200  conda-forge         
+numpy                         1.11.3 py27_blas_openblas_201  conda-forge         
+numpy                         1.11.3 py27_blas_openblas_202  conda-forge         
+numpy                         1.11.3 py27_blas_openblas_203  conda-forge         
+numpy                         1.11.3 py27_blas_openblash1522bff_1205  conda-forge         
+numpy                         1.11.3 py27_blas_openblashb06ca3d_205  conda-forge         
+numpy                         1.11.3 py27_blas_openblashd3ea46f_205  conda-forge         
+numpy                         1.11.3 py27h8b7e671_1206  conda-forge         
+numpy                         1.11.3 py27he5ce36f_1207  conda-forge         
+numpy                         1.11.3 py34_blas_openblas_200  conda-forge         
+numpy                         1.11.3 py34_blas_openblas_201  conda-forge         
+numpy                         1.11.3 py34_blas_openblas_202  conda-forge         
+numpy                         1.11.3 py34_blas_openblas_203  conda-forge         
+numpy                         1.11.3 py35_blas_openblas_200  conda-forge         
+numpy                         1.11.3 py35_blas_openblas_201  conda-forge         
+numpy                         1.11.3 py35_blas_openblas_202  conda-forge         
+numpy                         1.11.3 py35_blas_openblas_203  conda-forge         
+numpy                         1.11.3 py35_blas_openblashd3ea46f_205  conda-forge         
+numpy                         1.11.3 py36_blas_openblas_200  conda-forge         
+numpy                         1.11.3 py36_blas_openblas_201  conda-forge         
+numpy                         1.11.3 py36_blas_openblas_202  conda-forge         
+numpy                         1.11.3 py36_blas_openblas_203  conda-forge         
+numpy                         1.11.3 py36_blas_openblash1522bff_1205  conda-forge         
+numpy                         1.11.3 py36_blas_openblashb06ca3d_205  conda-forge         
+numpy                         1.11.3 py36_blas_openblashd3ea46f_205  conda-forge         
+numpy                         1.11.3 py36h8b7e671_1206  conda-forge         
+numpy                         1.11.3 py36he5ce36f_1207  conda-forge         
+numpy                         1.11.3 py37_blas_openblash1522bff_1205  conda-forge         
+numpy                         1.11.3 py37_blas_openblashb06ca3d_205  conda-forge         
+numpy                         1.11.3 py37_blas_openblashd3ea46f_205  conda-forge         
+numpy                         1.11.3 py37h8b7e671_1206  conda-forge         
+numpy                         1.11.3 py37he5ce36f_1207  conda-forge         
+numpy                         1.12.0 py27_blas_openblas_200  conda-forge         
+numpy                         1.12.0 py34_blas_openblas_200  conda-forge         
+numpy                         1.12.0 py35_blas_openblas_200  conda-forge         
+numpy                         1.12.0 py36_blas_openblas_200  conda-forge         
+numpy                         1.12.1 py27_blas_openblas_200  conda-forge         
+numpy                         1.12.1 py27_blas_openblas_201  conda-forge         
+numpy                         1.12.1 py27_blas_openblash1522bff_1001  conda-forge         
+numpy                         1.12.1 py27_blas_openblash24bf2e0_201  conda-forge         
+numpy                         1.12.1 py27_blas_openblashb06ca3d_1  conda-forge         
+numpy                         1.12.1 py34_blas_openblas_200  conda-forge         
+numpy                         1.12.1 py34_blas_openblas_201  conda-forge         
+numpy                         1.12.1 py35_blas_openblas_200  conda-forge         
+numpy                         1.12.1 py35_blas_openblas_201  conda-forge         
+numpy                         1.12.1 py36_blas_openblas_200  conda-forge         
+numpy                         1.12.1 py36_blas_openblas_201  conda-forge         
+numpy                         1.12.1 py36_blas_openblash1522bff_1001  conda-forge         
+numpy                         1.12.1 py36_blas_openblash24bf2e0_201  conda-forge         
+numpy                         1.12.1 py36_blas_openblashb06ca3d_1  conda-forge         
+numpy                         1.13.0 py27_blas_openblas_200  conda-forge         
+numpy                         1.13.0 py34_blas_openblas_200  conda-forge         
+numpy                         1.13.0 py35_blas_openblas_200  conda-forge         
+numpy                         1.13.0 py36_blas_openblas_200  conda-forge         
+numpy                         1.13.1 py27_blas_openblas_200  conda-forge         
+numpy                         1.13.1 py27_blas_openblas_201  conda-forge         
+numpy                         1.13.1 py34_blas_openblas_200  conda-forge         
+numpy                         1.13.1 py34_blas_openblas_201  conda-forge         
+numpy                         1.13.1 py35_blas_openblas_200  conda-forge         
+numpy                         1.13.1 py35_blas_openblas_201  conda-forge         
+numpy                         1.13.1 py36_blas_openblas_200  conda-forge         
+numpy                         1.13.1 py36_blas_openblas_201  conda-forge         
+numpy                         1.13.2 py27_blas_openblas_200  conda-forge         
+numpy                         1.13.2 py35_blas_openblas_200  conda-forge         
+numpy                         1.13.2 py36_blas_openblas_200  conda-forge         
+numpy                         1.13.3 py27_blas_openblas_200  conda-forge         
+numpy                         1.13.3 py27_blas_openblas_201  conda-forge         
+numpy                         1.13.3 py27_blas_openblash1522bff_1001  conda-forge         
+numpy                         1.13.3 py27_blas_openblash1522bff_1201  conda-forge         
+numpy                         1.13.3 py27_blas_openblashb06ca3d_1  conda-forge         
+numpy                         1.13.3 py27_blas_openblashb06ca3d_201  conda-forge         
+numpy                         1.13.3 py35_blas_openblas_200  conda-forge         
+numpy                         1.13.3 py35_blas_openblas_201  conda-forge         
+numpy                         1.13.3 py36_blas_openblas_200  conda-forge         
+numpy                         1.13.3 py36_blas_openblas_201  conda-forge         
+numpy                         1.13.3 py36_blas_openblash1522bff_1001  conda-forge         
+numpy                         1.13.3 py36_blas_openblash1522bff_1201  conda-forge         
+numpy                         1.13.3 py36_blas_openblashb06ca3d_1  conda-forge         
+numpy                         1.13.3 py36_blas_openblashb06ca3d_201  conda-forge         
+numpy                         1.14.0 py27_blas_openblas_200  conda-forge         
+numpy                         1.14.0 py34_blas_openblas_200  conda-forge         
+numpy                         1.14.0 py35_blas_openblas_200  conda-forge         
+numpy                         1.14.0 py36_blas_openblas_200  conda-forge         
+numpy                         1.14.1 py27_blas_openblas_200  conda-forge         
+numpy                         1.14.1 py35_blas_openblas_200  conda-forge         
+numpy                         1.14.1 py36_blas_openblas_200  conda-forge         
+numpy                         1.14.2 py27_blas_openblas_200  conda-forge         
+numpy                         1.14.2 py35_blas_openblas_200  conda-forge         
+numpy                         1.14.2 py36_blas_openblas_200  conda-forge         
+numpy                         1.14.3 py27_blas_openblas_200  conda-forge         
+numpy                         1.14.3 py35_blas_openblas_200  conda-forge         
+numpy                         1.14.3 py36_blas_openblas_200  conda-forge         
+numpy                         1.14.4 py27_blas_openblash24bf2e0_200  conda-forge         
+numpy                         1.14.4 py35_blas_openblash24bf2e0_200  conda-forge         
+numpy                         1.14.4 py36_blas_openblash24bf2e0_200  conda-forge         
+numpy                         1.14.5 py27_blas_openblash24bf2e0_200  conda-forge         
+numpy                         1.14.5 py27_blas_openblashd3ea46f_200  conda-forge         
+numpy                         1.14.5 py27_blas_openblashd3ea46f_201  conda-forge         
+numpy                         1.14.5 py27_blas_openblashd3ea46f_202  conda-forge         
+numpy                         1.14.5 py35_blas_openblash24bf2e0_200  conda-forge         
+numpy                         1.14.5 py35_blas_openblashd3ea46f_200  conda-forge         
+numpy                         1.14.5 py35_blas_openblashd3ea46f_201  conda-forge         
+numpy                         1.14.5 py35_blas_openblashd3ea46f_202  conda-forge         
+numpy                         1.14.5 py36_blas_openblash24bf2e0_200  conda-forge         
+numpy                         1.14.5 py36_blas_openblashd3ea46f_200  conda-forge         
+numpy                         1.14.5 py36_blas_openblashd3ea46f_201  conda-forge         
+numpy                         1.14.5 py36_blas_openblashd3ea46f_202  conda-forge         
+numpy                         1.14.5 py37_blas_openblashd3ea46f_202  conda-forge         
+numpy                         1.14.6 py27_blas_openblash1522bff_1000  conda-forge         
+numpy                         1.14.6 py27_blas_openblash1522bff_1200  conda-forge         
+numpy                         1.14.6 py27_blas_openblashb06ca3d_0  conda-forge         
+numpy                         1.14.6 py27_blas_openblashb06ca3d_200  conda-forge         
+numpy                         1.14.6 py27_blas_openblashd3ea46f_200  conda-forge         
+numpy                         1.14.6 py27h95a1406_1201  conda-forge         
+numpy                         1.14.6 py27he5ce36f_1201  conda-forge         
+numpy                         1.14.6 py35_blas_openblashd3ea46f_200  conda-forge         
+numpy                         1.14.6 py36_blas_openblash1522bff_1000  conda-forge         
+numpy                         1.14.6 py36_blas_openblash1522bff_1200  conda-forge         
+numpy                         1.14.6 py36_blas_openblashb06ca3d_0  conda-forge         
+numpy                         1.14.6 py36_blas_openblashb06ca3d_200  conda-forge         
+numpy                         1.14.6 py36_blas_openblashd3ea46f_200  conda-forge         
+numpy                         1.14.6 py36h95a1406_1201  conda-forge         
+numpy                         1.14.6 py36he5ce36f_1201  conda-forge         
+numpy                         1.14.6 py37_blas_openblash1522bff_1000  conda-forge         
+numpy                         1.14.6 py37_blas_openblash1522bff_1200  conda-forge         
+numpy                         1.14.6 py37_blas_openblashb06ca3d_0  conda-forge         
+numpy                         1.14.6 py37_blas_openblashb06ca3d_200  conda-forge         
+numpy                         1.14.6 py37_blas_openblashd3ea46f_200  conda-forge         
+numpy                         1.14.6 py37h95a1406_1201  conda-forge         
+numpy                         1.14.6 py37he5ce36f_1201  conda-forge         
+numpy                         1.14.6 py38h95a1406_1201  conda-forge         
+numpy                         1.15.0 py27_blas_openblashd3ea46f_200  conda-forge         
+numpy                         1.15.0 py35_blas_openblashd3ea46f_200  conda-forge         
+numpy                         1.15.0 py36_blas_openblashd3ea46f_200  conda-forge         
+numpy                         1.15.0 py37_blas_openblashd3ea46f_200  conda-forge         
+numpy                         1.15.1 py27_blas_openblashd3ea46f_0  conda-forge         
+numpy                         1.15.1 py27_blas_openblashd3ea46f_1  conda-forge         
+numpy                         1.15.1 py35_blas_openblashd3ea46f_0  conda-forge         
+numpy                         1.15.1 py35_blas_openblashd3ea46f_1  conda-forge         
+numpy                         1.15.1 py36_blas_openblashd3ea46f_0  conda-forge         
+numpy                         1.15.1 py36_blas_openblashd3ea46f_1  conda-forge         
+numpy                         1.15.1 py37_blas_openblashd3ea46f_1  conda-forge         
+numpy                         1.15.2 py27_blas_openblash1522bff_1001  conda-forge         
+numpy                         1.15.2 py27_blas_openblash1522bff_1201  conda-forge         
+numpy                         1.15.2 py27_blas_openblashb06ca3d_1  conda-forge         
+numpy                         1.15.2 py27_blas_openblashb06ca3d_201  conda-forge         
+numpy                         1.15.2 py27_blas_openblashd3ea46f_0  conda-forge         
+numpy                         1.15.2 py27_blas_openblashd3ea46f_1  conda-forge         
+numpy                         1.15.2 py35_blas_openblashd3ea46f_0  conda-forge         
+numpy                         1.15.2 py36_blas_openblash1522bff_1001  conda-forge         
+numpy                         1.15.2 py36_blas_openblash1522bff_1201  conda-forge         
+numpy                         1.15.2 py36_blas_openblashb06ca3d_1  conda-forge         
+numpy                         1.15.2 py36_blas_openblashb06ca3d_201  conda-forge         
+numpy                         1.15.2 py36_blas_openblashd3ea46f_0  conda-forge         
+numpy                         1.15.2 py36_blas_openblashd3ea46f_1  conda-forge         
+numpy                         1.15.2 py37_blas_openblash1522bff_1001  conda-forge         
+numpy                         1.15.2 py37_blas_openblash1522bff_1201  conda-forge         
+numpy                         1.15.2 py37_blas_openblashb06ca3d_1  conda-forge         
+numpy                         1.15.2 py37_blas_openblashb06ca3d_201  conda-forge         
+numpy                         1.15.2 py37_blas_openblashd3ea46f_1  conda-forge         
+numpy                         1.15.3 py27_blas_openblash1522bff_1000  conda-forge         
+numpy                         1.15.3 py27_blas_openblashb06ca3d_0  conda-forge         
+numpy                         1.15.3 py36_blas_openblash1522bff_1000  conda-forge         
+numpy                         1.15.3 py36_blas_openblashb06ca3d_0  conda-forge         
+numpy                         1.15.3 py37_blas_openblash1522bff_1000  conda-forge         
+numpy                         1.15.3 py37_blas_openblashb06ca3d_0  conda-forge         
+numpy                         1.15.4 py27_blas_openblash1522bff_1000  conda-forge         
+numpy                         1.15.4 py27_blas_openblashb06ca3d_0  conda-forge         
+numpy                         1.15.4 py27h8b7e671_1001  conda-forge         
+numpy                         1.15.4 py27h8b7e671_1002  conda-forge         
+numpy                         1.15.4 py36_blas_openblash1522bff_1000  conda-forge         
+numpy                         1.15.4 py36_blas_openblashb06ca3d_0  conda-forge         
+numpy                         1.15.4 py36h8b7e671_1001  conda-forge         
+numpy                         1.15.4 py36h8b7e671_1002  conda-forge         
+numpy                         1.15.4 py37_blas_openblash1522bff_1000  conda-forge         
+numpy                         1.15.4 py37_blas_openblashb06ca3d_0  conda-forge         
+numpy                         1.15.4 py37h8b7e671_1001  conda-forge         
+numpy                         1.15.4 py37h8b7e671_1002  conda-forge         
+numpy                         1.16.0 py27_blas_openblash1522bff_1000  conda-forge         
+numpy                         1.16.0 py36_blas_openblash1522bff_1000  conda-forge         
+numpy                         1.16.0 py37_blas_openblash1522bff_1000  conda-forge         
+numpy                         1.16.1 py27_blas_openblash1522bff_0  conda-forge         
+numpy                         1.16.1 py36_blas_openblash1522bff_0  conda-forge         
+numpy                         1.16.1 py37_blas_openblash1522bff_0  conda-forge         
+numpy                         1.16.2 py27_blas_openblash1522bff_0  conda-forge         
+numpy                         1.16.2  py27h7fc5cc3_0  conda-forge         
+numpy                         1.16.2  py27h8b7e671_1  conda-forge         
+numpy                         1.16.2 py36_blas_openblash1522bff_0  conda-forge         
+numpy                         1.16.2  py36h7fc5cc3_0  conda-forge         
+numpy                         1.16.2  py36h8b7e671_1  conda-forge         
+numpy                         1.16.2 py37_blas_openblash1522bff_0  conda-forge         
+numpy                         1.16.2  py37h7fc5cc3_0  conda-forge         
+numpy                         1.16.2  py37h8b7e671_1  conda-forge         
+numpy                         1.16.3  py27he5ce36f_0  conda-forge         
+numpy                         1.16.3  py36he5ce36f_0  conda-forge         
+numpy                         1.16.3  py37he5ce36f_0  conda-forge         
+numpy                         1.16.4  py27h95a1406_0  conda-forge         
+numpy                         1.16.4  py36h95a1406_0  conda-forge         
+numpy                         1.16.4  py37h95a1406_0  conda-forge         
+numpy                         1.16.5  py27h95a1406_0  conda-forge         
+numpy                         1.16.5  py36h2aa4a07_1  conda-forge         
+numpy                         1.16.5  py36h95a1406_0  conda-forge         
+numpy                         1.16.5  py37h95a1406_0  conda-forge         
+numpy                         1.16.5  py37haa41c4c_1  conda-forge         
+numpy                         1.16.5  py38h18fd61f_1  conda-forge         
+numpy                         1.16.5  py38h95a1406_0  conda-forge         
+numpy                         1.16.6  py36h2aa4a07_0  conda-forge         
+numpy                         1.16.6  py37haa41c4c_0  conda-forge         
+numpy                         1.16.6  py38h18fd61f_0  conda-forge         
+numpy                         1.17.0  py36h95a1406_0  conda-forge         
+numpy                         1.17.0  py37h95a1406_0  conda-forge         
+numpy                         1.17.1  py36h95a1406_0  conda-forge         
+numpy                         1.17.1  py37h95a1406_0  conda-forge         
+numpy                         1.17.2  py36h95a1406_0  conda-forge         
+numpy                         1.17.2  py37h95a1406_0  conda-forge         
+numpy                         1.17.3  py36h95a1406_0  conda-forge         
+numpy                         1.17.3  py37h95a1406_0  conda-forge         
+numpy                         1.17.3  py38h95a1406_0  conda-forge         
+numpy                         1.17.5  py36h2aa4a07_1  conda-forge         
+numpy                         1.17.5  py36h95a1406_0  conda-forge         
+numpy                         1.17.5  py37h95a1406_0  conda-forge         
+numpy                         1.17.5  py37haa41c4c_1  conda-forge         
+numpy                         1.17.5  py38h18fd61f_1  conda-forge         
+numpy                         1.17.5  py38h95a1406_0  conda-forge         
+numpy                         1.18.1  py36h7314795_1  conda-forge         
+numpy                         1.18.1  py36h95a1406_0  conda-forge         
+numpy                         1.18.1  py36he0f5f23_1  conda-forge         
+numpy                         1.18.1  py37h8960a57_1  conda-forge         
+numpy                         1.18.1  py37h95a1406_0  conda-forge         
+numpy                         1.18.1  py38h8854b6b_1  conda-forge         
+numpy                         1.18.1  py38h95a1406_0  conda-forge         
+numpy                         1.18.4  py36h7314795_0  conda-forge         
+numpy                         1.18.4  py36he0f5f23_0  conda-forge         
+numpy                         1.18.4  py37h8960a57_0  conda-forge         
+numpy                         1.18.4  py38h8854b6b_0  conda-forge         
+numpy                         1.18.5  py36h7314795_0  conda-forge         
+numpy                         1.18.5  py36he0f5f23_0  conda-forge         
+numpy                         1.18.5  py37h8960a57_0  conda-forge         
+numpy                         1.18.5  py38h8854b6b_0  conda-forge         
+numpy                         1.19.0  py36h7314795_0  conda-forge         
+numpy                         1.19.0  py36he0f5f23_0  conda-forge         
+numpy                         1.19.0  py37h8960a57_0  conda-forge         
+numpy                         1.19.0  py38h8854b6b_0  conda-forge         
+numpy                         1.19.1  py36h3849536_1  conda-forge         
+numpy                         1.19.1  py36h3849536_2  conda-forge         
+numpy                         1.19.1  py36h7314795_0  conda-forge         
+numpy                         1.19.1  py36he0f5f23_0  conda-forge         
+numpy                         1.19.1  py36he0f5f23_1  conda-forge         
+numpy                         1.19.1  py36he0f5f23_2  conda-forge         
+numpy                         1.19.1  py37h7ea13bd_1  conda-forge         
+numpy                         1.19.1  py37h7ea13bd_2  conda-forge         
+numpy                         1.19.1  py37h8960a57_0  conda-forge         
+numpy                         1.19.1  py38h8854b6b_0  conda-forge         
+numpy                         1.19.1  py38hbc27379_1  conda-forge         
+numpy                         1.19.1  py38hbc27379_2  conda-forge         
+numpy                         1.19.2  py36h3849536_0  conda-forge         
+numpy                         1.19.2  py36h3849536_1  conda-forge         
+numpy                         1.19.2  py36h68c22af_1  conda-forge         
+numpy                         1.19.2  py36h865be6f_1  conda-forge         
+numpy                         1.19.2  py36he0f5f23_1  conda-forge         
+numpy                         1.19.2  py37h7008fea_1  conda-forge         
+numpy                         1.19.2  py37h7ea13bd_0  conda-forge         
+numpy                         1.19.2  py37h7ea13bd_1  conda-forge         
+numpy                         1.19.2  py38hbc27379_0  conda-forge         
+numpy                         1.19.2  py38hbc27379_1  conda-forge         
+numpy                         1.19.2  py38hf89b668_1  conda-forge         
+numpy                         1.19.2  py39h2bb7b6c_1  conda-forge         
+numpy                         1.19.2  py39hb68c0c8_1  conda-forge         
+numpy                         1.19.4  py36h2aa4a07_2  conda-forge         
+numpy                         1.19.4  py36h8732dcd_0  conda-forge         
+numpy                         1.19.4  py36h8732dcd_1  conda-forge         
+numpy                         1.19.4  py36hf5aa452_0  conda-forge         
+numpy                         1.19.4  py37h7e9df27_0  conda-forge         
+numpy                         1.19.4  py37h7e9df27_1  conda-forge         
+numpy                         1.19.4  py37haa41c4c_2  conda-forge         
+numpy                         1.19.4  py38h18fd61f_2  conda-forge         
+numpy                         1.19.4  py38hf0fd68c_0  conda-forge         
+numpy                         1.19.4  py38hf0fd68c_1  conda-forge         
+numpy                         1.19.4  py39h57d35e7_0  conda-forge         
+numpy                         1.19.4  py39h57d35e7_1  conda-forge         
+numpy                         1.19.4  py39hdbf815f_2  conda-forge         
+numpy                         1.19.5  py36h2aa4a07_0  conda-forge         
+numpy                         1.19.5  py36h2aa4a07_1  conda-forge         
+numpy                         1.19.5  py36h7e87304_0  conda-forge         
+numpy                         1.19.5  py36h7e87304_1  conda-forge         
+numpy                         1.19.5  py36hfc0c790_2  conda-forge         
+numpy                         1.19.5  py37h038b26d_2  conda-forge         
+numpy                         1.19.5  py37h3e96413_3  conda-forge         
+numpy                         1.19.5  py37h620df1f_1  conda-forge         
+numpy                         1.19.5  py37h620df1f_2  conda-forge         
+numpy                         1.19.5  py37haa41c4c_0  conda-forge         
+numpy                         1.19.5  py37haa41c4c_1  conda-forge         
+numpy                         1.19.5  py37hf0d26b2_3  conda-forge         
+numpy                         1.19.5  py38h18fd61f_0  conda-forge         
+numpy                         1.19.5  py38h18fd61f_1  conda-forge         
+numpy                         1.19.5  py38h8246c76_3  conda-forge         
+numpy                         1.19.5  py38h9894fe3_2  conda-forge         
+numpy                         1.19.5  py38hd7c341c_3  conda-forge         
+numpy                         1.19.5  py39hbb6b2ec_3  conda-forge         
+numpy                         1.19.5  py39hd249d9e_3  conda-forge         
+numpy                         1.19.5  py39hdbf815f_0  conda-forge         
+numpy                         1.19.5  py39hdbf815f_1  conda-forge         
+numpy                         1.19.5  py39hdbf815f_2  conda-forge         
+numpy                         1.20.0  py37h620df1f_0  conda-forge         
+numpy                         1.20.0  py37haa41c4c_0  conda-forge         
+numpy                         1.20.0  py38h18fd61f_0  conda-forge         
+numpy                         1.20.0  py39hdbf815f_0  conda-forge         
+numpy                         1.20.1  py37h620df1f_0  conda-forge         
+numpy                         1.20.1  py37haa41c4c_0  conda-forge         
+numpy                         1.20.1  py38h18fd61f_0  conda-forge         
+numpy                         1.20.1  py39hdbf815f_0  conda-forge         
+numpy                         1.20.2  py37h038b26d_0  conda-forge         
+numpy                         1.20.2  py37h620df1f_0  conda-forge         
+numpy                         1.20.2  py38h9894fe3_0  conda-forge         
+numpy                         1.20.2  py39hdbf815f_0  conda-forge         
+numpy                         1.20.3  py37h038b26d_0  conda-forge         
+numpy                         1.20.3  py37h038b26d_1  conda-forge         
+numpy                         1.20.3  py37h3e96413_2  conda-forge         
+numpy                         1.20.3  py37h620df1f_0  conda-forge         
+numpy                         1.20.3  py37h620df1f_1  conda-forge         
+numpy                         1.20.3  py37hf0d26b2_2  conda-forge         
+numpy                         1.20.3  py38h8246c76_2  conda-forge         
+numpy                         1.20.3  py38h9894fe3_0  conda-forge         
+numpy                         1.20.3  py38h9894fe3_1  conda-forge         
+numpy                         1.20.3  py38hd7c341c_2  conda-forge         
+numpy                         1.20.3  py39hbb6b2ec_2  conda-forge         
+numpy                         1.20.3  py39hd249d9e_2  conda-forge         
+numpy                         1.20.3  py39hdbf815f_0  conda-forge         
+numpy                         1.20.3  py39hdbf815f_1  conda-forge         
+numpy                         1.21.0  py37h038b26d_0  conda-forge         
+numpy                         1.21.0  py37h620df1f_0  conda-forge         
+numpy                         1.21.0  py38h9894fe3_0  conda-forge         
+numpy                         1.21.0  py39hdbf815f_0  conda-forge         
+numpy                         1.21.1  py37h038b26d_0  conda-forge         
+numpy                         1.21.1  py37h620df1f_0  conda-forge         
+numpy                         1.21.1  py38h9894fe3_0  conda-forge         
+numpy                         1.21.1  py39hdbf815f_0  conda-forge         
+numpy                         1.21.2  py37h31617e3_0  conda-forge         
+numpy                         1.21.2  py37h620df1f_0  conda-forge         
+numpy                         1.21.2  py38he2449b9_0  conda-forge         
+numpy                         1.21.2  py39hdbf815f_0  conda-forge         
+numpy                         1.21.3 py310h57288b1_1  conda-forge         
+numpy                         1.21.3  py37h31617e3_0  conda-forge         
+numpy                         1.21.3  py37h31617e3_1  conda-forge         
+numpy                         1.21.3  py37h620df1f_0  conda-forge         
+numpy                         1.21.3  py37h620df1f_1  conda-forge         
+numpy                         1.21.3  py38he2449b9_0  conda-forge         
+numpy                         1.21.3  py38he2449b9_1  conda-forge         
+numpy                         1.21.3  py39hdbf815f_0  conda-forge         
+numpy                         1.21.3  py39hdbf815f_1  conda-forge         
+numpy                         1.21.4 py310h57288b1_0  conda-forge         
+numpy                         1.21.4  py37h31617e3_0  conda-forge         
+numpy                         1.21.4  py37h620df1f_0  conda-forge         
+numpy                         1.21.4  py38he2449b9_0  conda-forge         
+numpy                         1.21.4  py39hdbf815f_0  conda-forge         
+numpy                         1.21.5 py310h45f3432_1  conda-forge         
+numpy                         1.21.5 py310h647a097_0  conda-forge         
+numpy                         1.21.5  py37h18e8e3d_0  conda-forge         
+numpy                         1.21.5  py37h976b520_1  conda-forge         
+numpy                         1.21.5  py37hf2998dd_0  conda-forge         
+numpy                         1.21.5  py38h1d589f8_1  conda-forge         
+numpy                         1.21.5  py38h87f13fb_0  conda-forge         
+numpy                         1.21.5  py38hf95d648_1  conda-forge         
+numpy                         1.21.5  py39h18676bf_1  conda-forge         
+numpy                         1.21.5  py39h264d414_1  conda-forge         
+numpy                         1.21.5  py39haac66dc_0  conda-forge         
+numpy                         1.21.6 py310h45f3432_0  conda-forge         
+numpy                         1.21.6  py37h976b520_0  conda-forge         
+numpy                         1.21.6  py38h1d589f8_0  conda-forge         
+numpy                         1.21.6  py38hf95d648_0  conda-forge         
+numpy                         1.21.6  py39h18676bf_0  conda-forge         
+numpy                         1.21.6  py39h264d414_0  conda-forge         
+numpy                         1.22.0 py310h454958d_0  conda-forge         
+numpy                         1.22.0 py310h454958d_1  conda-forge         
+numpy                         1.22.0  py38h6ae9a64_0  conda-forge         
+numpy                         1.22.0  py38h6ae9a64_1  conda-forge         
+numpy                         1.22.0  py39h91f2184_0  conda-forge         
+numpy                         1.22.0  py39h91f2184_1  conda-forge         
+numpy                         1.22.1 py310h454958d_0  conda-forge         
+numpy                         1.22.1  py38h6ae9a64_0  conda-forge         
+numpy                         1.22.1  py39h91f2184_0  conda-forge         
+numpy                         1.22.2 py310h454958d_0  conda-forge         
+numpy                         1.22.2  py38h6ae9a64_0  conda-forge         
+numpy                         1.22.2  py39h91f2184_0  conda-forge         
+numpy                         1.22.3 py310h45f3432_0  conda-forge         
+numpy                         1.22.3 py310h45f3432_1  conda-forge         
+numpy                         1.22.3 py310h45f3432_2  conda-forge         
+numpy                         1.22.3 py310h4ef5377_2  conda-forge         
+numpy                         1.22.3  py38h05e7239_0  conda-forge         
+numpy                         1.22.3  py38h05e7239_1  conda-forge         
+numpy                         1.22.3  py38h1d589f8_2  conda-forge         
+numpy                         1.22.3  py38h649d9f0_2  conda-forge         
+numpy                         1.22.3  py38h99721a1_2  conda-forge         
+numpy                         1.22.3  py38hf95d648_2  conda-forge         
+numpy                         1.22.3  py39h18676bf_0  conda-forge         
+numpy                         1.22.3  py39h18676bf_1  conda-forge         
+numpy                         1.22.3  py39h18676bf_2  conda-forge         
+numpy                         1.22.3  py39h264d414_2  conda-forge         
+numpy                         1.22.3  py39hc58783e_2  conda-forge         
+numpy                         1.22.3  py39hceb6dda_2  conda-forge         
+numpy                         1.22.4 py310h4ef5377_0  conda-forge         
+numpy                         1.22.4  py38h649d9f0_0  conda-forge         
+numpy                         1.22.4  py38h99721a1_0  conda-forge         
+numpy                         1.22.4  py39hc58783e_0  conda-forge         
+numpy                         1.22.4  py39hceb6dda_0  conda-forge         
+numpy                         1.23.0 py310h53a5b5f_0  conda-forge         
+numpy                         1.23.0  py38h10123e4_0  conda-forge         
+numpy                         1.23.0  py38h3a7f9d9_0  conda-forge         
+numpy                         1.23.0  py39hba7629e_0  conda-forge         
+numpy                         1.23.0  py39hf05da4a_0  conda-forge         
+numpy                         1.23.1 py310h53a5b5f_0  conda-forge         
+numpy                         1.23.1  py38h10123e4_0  conda-forge         
+numpy                         1.23.1  py38h3a7f9d9_0  conda-forge         
+numpy                         1.23.1  py39hba7629e_0  conda-forge         
+numpy                         1.23.1  py39hf05da4a_0  conda-forge         
+numpy                         1.23.2 py310h53a5b5f_0  conda-forge         
+numpy                         1.23.2  py38h10123e4_0  conda-forge         
+numpy                         1.23.2  py38h3a7f9d9_0  conda-forge         
+numpy                         1.23.2  py39hba7629e_0  conda-forge         
+numpy                         1.23.2  py39hf05da4a_0  conda-forge         
+numpy                         1.23.3 py310h53a5b5f_0  conda-forge         
+numpy                         1.23.3  py38h10123e4_0  conda-forge         
+numpy                         1.23.3  py38h3a7f9d9_0  conda-forge         
+numpy                         1.23.3  py39hba7629e_0  conda-forge         
+numpy                         1.23.3  py39hf05da4a_0  conda-forge         
+numpy                         1.23.4 py310h53a5b5f_0  conda-forge         
+numpy                         1.23.4 py310h53a5b5f_1  conda-forge         
+numpy                         1.23.4 py311h7d28db0_1  conda-forge         
+numpy                         1.23.4  py38h7042d01_0  conda-forge         
+numpy                         1.23.4  py38h7042d01_1  conda-forge         
+numpy                         1.23.4  py38h8e54316_0  conda-forge         
+numpy                         1.23.4  py38h8e54316_1  conda-forge         
+numpy                         1.23.4  py39h3d75532_0  conda-forge         
+numpy                         1.23.4  py39h3d75532_1  conda-forge         
+numpy                         1.23.4  py39h4fa106f_0  conda-forge         
+numpy                         1.23.4  py39h4fa106f_1  conda-forge         
+numpy                         1.23.5 py310h53a5b5f_0  conda-forge         
+numpy                         1.23.5 py311h7d28db0_0  conda-forge         
+numpy                         1.23.5  py38h7042d01_0  conda-forge         
+numpy                         1.23.5  py38h8e54316_0  conda-forge         
+numpy                         1.23.5  py39h3d75532_0  conda-forge         
+numpy                         1.23.5  py39h4fa106f_0  conda-forge         
+numpy                         1.24.0 py310h08bbf29_0  conda-forge         
+numpy                         1.24.0 py311hbde0eaa_0  conda-forge         
+numpy                         1.24.0  py38h5571e69_0  conda-forge         
+numpy                         1.24.0  py38hab0fcb9_0  conda-forge         
+numpy                         1.24.0  py39h223a676_0  conda-forge         
+numpy                         1.24.0  py39hb10b683_0  conda-forge         
+numpy                         1.24.1 py310h08bbf29_0  conda-forge         
+numpy                         1.24.1 py310h8deb116_0  conda-forge         
+numpy                         1.24.1 py311h8e6699e_0  conda-forge         
+numpy                         1.24.1 py311hbde0eaa_0  conda-forge         
+numpy                         1.24.1  py38h10c12cc_0  conda-forge         
+numpy                         1.24.1  py38h5571e69_0  conda-forge         
+numpy                         1.24.1  py38hab0fcb9_0  conda-forge         
+numpy                         1.24.1  py38hab853d4_0  conda-forge         
+numpy                         1.24.1  py39h223a676_0  conda-forge         
+numpy                         1.24.1  py39h60c9533_0  conda-forge         
+numpy                         1.24.1  py39h7360e5f_0  conda-forge         
+numpy                         1.24.1  py39hb10b683_0  conda-forge         
+numpy                         1.24.2 py310h8deb116_0  conda-forge         
+numpy                         1.24.2 py311h8e6699e_0  conda-forge         
+numpy                         1.24.2  py38h10c12cc_0  conda-forge         
+numpy                         1.24.2  py38hab853d4_0  conda-forge         
+numpy                         1.24.2  py39h60c9533_0  conda-forge         
+numpy                         1.24.2  py39h7360e5f_0  conda-forge         
+numpy                         1.24.3 py310ha4c1d20_0  conda-forge         
+numpy                         1.24.3 py311h64a7726_0  conda-forge         
+numpy                         1.24.3  py38h59b608b_0  conda-forge         
+numpy                         1.24.3  py38hdd4dd61_0  conda-forge         
+numpy                         1.24.3  py39h129f8d9_0  conda-forge         
+numpy                         1.24.3  py39h6183b62_0  conda-forge         
+numpy                         1.24.4 py310ha4c1d20_0  conda-forge         
+numpy                         1.24.4 py311h64a7726_0  conda-forge         
+numpy                         1.24.4  py38h59b608b_0  conda-forge         
+numpy                         1.24.4  py38hdd4dd61_0  conda-forge         
+numpy                         1.24.4  py39h129f8d9_0  conda-forge         
+numpy                         1.24.4  py39h6183b62_0  conda-forge         
+numpy                         1.25.0 py310ha4c1d20_0  conda-forge         
+numpy                         1.25.0 py311h64a7726_0  conda-forge         
+numpy                         1.25.0  py39h129f8d9_0  conda-forge         
+numpy                         1.25.0  py39h6183b62_0  conda-forge         
+numpy                         1.25.1 py310ha4c1d20_0  conda-forge         
+numpy                         1.25.1 py311h64a7726_0  conda-forge         
+numpy                         1.25.1  py39h129f8d9_0  conda-forge         
+numpy                         1.25.1  py39h6183b62_0  conda-forge         
+numpy                         1.25.2 py310ha4c1d20_0  conda-forge         
+numpy                         1.25.2 py311h64a7726_0  conda-forge         
+numpy                         1.25.2  py39h129f8d9_0  conda-forge         
+numpy                         1.25.2  py39h6183b62_0  conda-forge         
+numpy                         1.26.0 py310ha4c1d20_0  conda-forge         
+numpy                         1.26.0 py310hb13e2d6_0  conda-forge         
+numpy                         1.26.0 py311h64a7726_0  conda-forge         
+numpy                         1.26.0 py312heda63a1_0  conda-forge         
+numpy                         1.26.0  py39h129f8d9_0  conda-forge         
+numpy                         1.26.0  py39h474f0d3_0  conda-forge         
+numpy                         1.26.0  py39h6183b62_0  conda-forge         
+numpy                         1.26.0  py39h6dedee3_0  conda-forge         
+numpy                         1.26.2 py310hb13e2d6_0  conda-forge         
+numpy                         1.26.2 py311h64a7726_0  conda-forge         
+numpy                         1.26.2 py312heda63a1_0  conda-forge         
+numpy                         1.26.2  py39h474f0d3_0  conda-forge         
+numpy                         1.26.2  py39h6dedee3_0  conda-forge         
+numpy                         1.26.3 py310hb13e2d6_0  conda-forge         
+numpy                         1.26.3 py311h64a7726_0  conda-forge         
+numpy                         1.26.3 py312heda63a1_0  conda-forge         
+numpy                         1.26.3  py39h474f0d3_0  conda-forge         
+numpy                         1.26.3  py39h6dedee3_0  conda-forge         
+numpy                         1.26.4 py310hb13e2d6_0  conda-forge         
+numpy                         1.26.4 py311h64a7726_0  conda-forge         
+numpy                         1.26.4 py312heda63a1_0  conda-forge         
+numpy                         1.26.4  py39h474f0d3_0  conda-forge         
+numpy                         1.26.4  py39h6dedee3_0  conda-forge         
+numpy                          2.0.0 py310h515e003_0  conda-forge         
+numpy                          2.0.0 py311h1461c94_0  conda-forge         
+numpy                          2.0.0 py312h22e1c76_0  conda-forge         
+numpy                          2.0.0  py39ha0965c0_0  conda-forge         
+numpy                          2.0.1 py310hf9f9071_0  conda-forge         
+numpy                          2.0.1 py311hed25524_0  conda-forge         
+numpy                          2.0.1 py312h1103770_0  conda-forge         
+numpy                          2.0.1  py39h2fd3214_0  conda-forge         
+numpy                          2.0.2 py310hd6e36ab_0  conda-forge         
+numpy                          2.0.2 py310hd6e36ab_1  conda-forge         
+numpy                          2.0.2 py311h71ddf71_0  conda-forge         
+numpy                          2.0.2 py311h71ddf71_1  conda-forge         
+numpy                          2.0.2 py312h58c1407_0  conda-forge         
+numpy                          2.0.2 py312h58c1407_1  conda-forge         
+numpy                          2.0.2  py39h9cb892a_0  conda-forge         
+numpy                          2.0.2  py39h9cb892a_1  conda-forge         
+numpy                          2.1.0 py310hd6e36ab_1  conda-forge         
+numpy                          2.1.0 py310hf9f9071_0  conda-forge         
+numpy                          2.1.0 py311h71ddf71_1  conda-forge         
+numpy                          2.1.0 py311hed25524_0  conda-forge         
+numpy                          2.1.0 py312h1103770_0  conda-forge         
+numpy                          2.1.0 py312h58c1407_1  conda-forge         
+numpy                          2.1.0 py313h4bf6692_1  conda-forge         
+numpy                          2.1.1 py310hd6e36ab_0  conda-forge         
+numpy                          2.1.1 py311h71ddf71_0  conda-forge         
+numpy                          2.1.1 py312h58c1407_0  conda-forge         
+numpy                          2.1.1 py313h4bf6692_0  conda-forge         
+numpy                          2.1.2 py310hd6e36ab_0  conda-forge         
+numpy                          2.1.2 py311h71ddf71_0  conda-forge         
+numpy                          2.1.2 py312h58c1407_0  conda-forge         
+numpy                          2.1.2 py313h4bf6692_0  conda-forge         
+numpy                          2.1.2 py313hb01392b_0  conda-forge         
+numpy                          2.1.3 py310hd6e36ab_0  conda-forge         
+numpy                          2.1.3 py311h71ddf71_0  conda-forge         
+numpy                          2.1.3 py312h58c1407_0  conda-forge         
+numpy                          2.1.3 py313h4bf6692_0  conda-forge         
+numpy                          2.1.3 py313hb01392b_0  conda-forge         
+numpy                          2.2.0 py310h5851e9f_0  conda-forge         
+numpy                          2.2.0 py311hf916aec_0  conda-forge         
+numpy                          2.2.0 py312h7e784f5_0  conda-forge         
+numpy                          2.2.0 py313h151ba9f_0  conda-forge         
+numpy                          2.2.0 py313hb30382a_0  conda-forge         
+numpy                          2.2.1 py310h5851e9f_0  conda-forge         
+numpy                          2.2.1 py311hf916aec_0  conda-forge         
+numpy                          2.2.1 py312h7e784f5_0  conda-forge         
+numpy                          2.2.1 py313h151ba9f_0  conda-forge         
+numpy                          2.2.1 py313hb30382a_0  conda-forge         
+numpy                          2.2.2 py310hefbff90_0  conda-forge         
+numpy                          2.2.2 py311h5d046bc_0  conda-forge         
+numpy                          2.2.2 py312h72c5963_0  conda-forge         
+numpy                          2.2.2 py313h103f029_0  conda-forge         
+numpy                          2.2.2 py313h17eae1a_0  conda-forge         
+numpy                          2.2.3 py310hefbff90_0  conda-forge         
+numpy                          2.2.3 py311h5d046bc_0  conda-forge         
+numpy                          2.2.3 py312h72c5963_0  conda-forge         
+numpy                          2.2.3 py313h103f029_0  conda-forge         
+numpy                          2.2.3 py313h17eae1a_0  conda-forge         
+numpy                          2.2.4 py310hefbff90_0  conda-forge         
+numpy                          2.2.4 py311h5d046bc_0  conda-forge         
+numpy                          2.2.4 py312h72c5963_0  conda-forge         
+numpy                          2.2.4 py313h103f029_0  conda-forge         
+numpy                          2.2.4 py313h17eae1a_0  conda-forge         
+[?2004h(my_env) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda install numpy -y[27mconda install numpy -y
+[?2004lChannels:
+ - conda-forge
+Platform: linux-64
+Collecting package metadata (repodata.json): - \ | / - done
+Solving environment: | / done
+
+
+==> WARNING: A newer version of conda exists. <==
+    current version: 24.11.3
+    latest version: 25.1.1
+
+Please update conda by running
+
+    $ conda update -n base -c conda-forge conda
+
+
+
+## Package Plan ##
+
+  environment location: /home/abhiram/conda/envs/my_env
+
+  added / updated specs:
+    - numpy
+
+
+The following packages will be downloaded:
+
+    package                    |            build
+    ---------------------------|-----------------
+    libblas-3.9.0              |31_h59b9bed_openblas          16 KB  conda-forge
+    libcblas-3.9.0             |31_he106b2a_openblas          16 KB  conda-forge
+    libgfortran-14.2.0         |       h69a702a_2          52 KB  conda-forge
+    libgfortran5-14.2.0        |       hf1ad2bd_2         1.4 MB  conda-forge
+    liblapack-3.9.0            |31_h7ac8fdf_openblas          16 KB  conda-forge
+    libopenblas-0.3.29         |pthreads_h94d23a6_0         5.6 MB  conda-forge
+    numpy-2.2.4                |  py310hefbff90_0         7.6 MB  conda-forge
+    python_abi-3.10            |          5_cp310           6 KB  conda-forge
+    ------------------------------------------------------------
+                                           Total:        14.8 MB
+
+The following NEW packages will be INSTALLED:
+
+  libblas            conda-forge/linux-64::libblas-3.9.0-31_h59b9bed_openblas 
+  libcblas           conda-forge/linux-64::libcblas-3.9.0-31_he106b2a_openblas 
+  libgfortran        conda-forge/linux-64::libgfortran-14.2.0-h69a702a_2 
+  libgfortran5       conda-forge/linux-64::libgfortran5-14.2.0-hf1ad2bd_2 
+  liblapack          conda-forge/linux-64::liblapack-3.9.0-31_h7ac8fdf_openblas 
+  libopenblas        conda-forge/linux-64::libopenblas-0.3.29-pthreads_h94d23a6_0 
+  libstdcxx          conda-forge/linux-64::libstdcxx-14.2.0-h8f9b012_2 
+  numpy              conda-forge/linux-64::numpy-2.2.4-py310hefbff90_0 
+  python_abi         conda-forge/linux-64::python_abi-3.10-5_cp310 
+
+
+
+Downloading and Extracting Packages:
+numpy-2.2.4          | 7.6 MB    |                                                                               |   0% 
+libopenblas-0.3.29   | 5.6 MB    |                                                                               |   0% [A
+
+libgfortran5-14.2.0  | 1.4 MB    |                                                                               |   0% [A[A
+
+
+libgfortran-14.2.0   | 52 KB     |                                                                               |   0% [A[A[A
+
+
+
+libblas-3.9.0        | 16 KB     |                                                                               |   0% [A[A[A[A
+
+
+
+
+libcblas-3.9.0       | 16 KB     |                                                                               |   0% [A[A[A[A[A
+
+
+
+
+
+liblapack-3.9.0      | 16 KB     |                                                                               |   0% [A[A[A[A[A[A
+
+
+
+
+
+
+python_abi-3.10      | 6 KB      |                                                                               |   0% [A[A[A[A[A[A[A
+
+
+libgfortran-14.2.0   | 52 KB     | #######################4                                                      |  30% [A[A[A
+
+
+libgfortran-14.2.0   | 52 KB     | ######################################################################4       |  91% [A[A[A
+
+
+libgfortran-14.2.0   | 52 KB     | ############################################################################# | 100% [A[A[A
+
+
+libgfortran-14.2.0   | 52 KB     | ############################################################################# | 100% [A[A[A
+
+libgfortran5-14.2.0  | 1.4 MB    | 8                                                                             |   1% [A[A
+
+libgfortran5-14.2.0  | 1.4 MB    | #7                                                                            |   2% [A[A
+
+libgfortran5-14.2.0  | 1.4 MB    | ##5                                                                           |   3% [A[Anumpy-2.2.4          | 7.6 MB    | 1                                                                             |   0% numpy-2.2.4          | 7.6 MB    | 4                                                                             |   1% 
+libopenblas-0.3.29   | 5.6 MB    | 2                                                                             |   0% [A
+libopenblas-0.3.29   | 5.6 MB    | 6                                                                             |   1% [A
+
+
+
+libblas-3.9.0        | 16 KB     | ##########################################################################8   |  97% [A[A[A[A
+
+
+
+libblas-3.9.0        | 16 KB     | ############################################################################# | 100% [A[A[A[A
+
+
+
+libblas-3.9.0        | 16 KB     | ############################################################################# | 100% [A[A[A[A
+
+libgfortran5-14.2.0  | 1.4 MB    | ###4                                                                          |   4% [A[A
+
+
+
+
+libcblas-3.9.0       | 16 KB     | ###########################################################################1  |  98% [A[A[A[A[A
+
+
+
+
+libcblas-3.9.0       | 16 KB     | ############################################################################# | 100% [A[A[A[A[A
+
+
+
+
+libcblas-3.9.0       | 16 KB     | ############################################################################# | 100% [A[A[A[A[A
+
+libgfortran5-14.2.0  | 1.4 MB    | #####1                                                                        |   7% [A[Anumpy-2.2.4          | 7.6 MB    | 7                                                                             |   1% numpy-2.2.4          | 7.6 MB    | #1                                                                            |   1% 
+libopenblas-0.3.29   | 5.6 MB    | 8                                                                             |   1% [A
+libopenblas-0.3.29   | 5.6 MB    | #2                                                                            |   2% [A
+
+libgfortran5-14.2.0  | 1.4 MB    | ######9                                                                       |   9% [A[A
+
+libgfortran5-14.2.0  | 1.4 MB    | ########6                                                                     |  11% [A[A
+
+libgfortran5-14.2.0  | 1.4 MB    | ##########3                                                                   |  13% [A[A
+
+libgfortran5-14.2.0  | 1.4 MB    | ############                                                                  |  16% [A[A
+
+libgfortran5-14.2.0  | 1.4 MB    | #############8                                                                |  18% [A[Anumpy-2.2.4          | 7.6 MB    | #4                                                                            |   2% 
+
+
+
+
+
+liblapack-3.9.0      | 16 KB     | ###########################################################################1  |  98% [A[A[A[A[A[A
+
+
+
+
+
+liblapack-3.9.0      | 16 KB     | ############################################################################# | 100% [A[A[A[A[A[Anumpy-2.2.4          | 7.6 MB    | #5                                                                            |   2% 
+
+
+
+
+
+liblapack-3.9.0      | 16 KB     | ############################################################################# | 100% [A[A[A[A[A[Anumpy-2.2.4          | 7.6 MB    | #8                                                                            |   2% 
+
+
+
+
+
+
+python_abi-3.10      | 6 KB      | ############################################################################# | 100% [A[A[A[A[A[A[A
+
+
+
+
+
+
+python_abi-3.10      | 6 KB      | ############################################################################# | 100% [A[A[A[A[A[A[A
+
+
+
+
+
+
+python_abi-3.10      | 6 KB      | ############################################################################# | 100% [A[A[A[A[A[A[Anumpy-2.2.4          | 7.6 MB    | ##2                                                                           |   3% numpy-2.2.4          | 7.6 MB    | ##6                                                                           |   3% 
+libopenblas-0.3.29   | 5.6 MB    | #7                                                                            |   2% [A
+libopenblas-0.3.29   | 5.6 MB    | ##3                                                                           |   3% [A
+libopenblas-0.3.29   | 5.6 MB    | ##9                                                                           |   4% [A
+
+libgfortran5-14.2.0  | 1.4 MB    | ################3                                                             |  21% [A[Anumpy-2.2.4          | 7.6 MB    | ###                                                                           |   4% 
+
+libgfortran5-14.2.0  | 1.4 MB    | ##################1                                                           |  24% [A[A
+
+libgfortran5-14.2.0  | 1.4 MB    | ###################8                                                          |  26% [A[Anumpy-2.2.4          | 7.6 MB    | ###3                                                                          |   4% 
+libopenblas-0.3.29   | 5.6 MB    | ###4                                                                          |   4% [Anumpy-2.2.4          | 7.6 MB    | ###7                                                                          |   5% 
+libopenblas-0.3.29   | 5.6 MB    | ###6                                                                          |   5% [A
+
+libgfortran5-14.2.0  | 1.4 MB    | #####################5                                                        |  28% [A[A
+
+libgfortran5-14.2.0  | 1.4 MB    | ############################################                                  |  57% [A[Anumpy-2.2.4          | 7.6 MB    | ####5                                                                         |   6% numpy-2.2.4          | 7.6 MB    | #####                                                                         |   7% 
+libopenblas-0.3.29   | 5.6 MB    | ####4                                                                         |   6% [Anumpy-2.2.4          | 7.6 MB    | #####5                                                                        |   7% 
+libopenblas-0.3.29   | 5.6 MB    | ####9                                                                         |   6% [A
+libopenblas-0.3.29   | 5.6 MB    | #####1                                                                        |   7% [Anumpy-2.2.4          | 7.6 MB    | #####8                                                                        |   8% 
+libopenblas-0.3.29   | 5.6 MB    | #####5                                                                        |   7% [Anumpy-2.2.4          | 7.6 MB    | ######1                                                                       |   8% 
+libopenblas-0.3.29   | 5.6 MB    | #####7                                                                        |   7% [A
+
+libgfortran5-14.2.0  | 1.4 MB    | ##################################################                            |  65% [A[A
+libopenblas-0.3.29   | 5.6 MB    | ######1                                                                       |   8% [Anumpy-2.2.4          | 7.6 MB    | ######4                                                                       |   8% numpy-2.2.4          | 7.6 MB    | ######6                                                                       |   9% 
+libopenblas-0.3.29   | 5.6 MB    | ######3                                                                       |   8% [A
+libopenblas-0.3.29   | 5.6 MB    | ######6                                                                       |   9% [A
+
+libgfortran5-14.2.0  | 1.4 MB    | ######################################################3                       |  71% [A[A
+libopenblas-0.3.29   | 5.6 MB    | ######8                                                                       |   9% [Anumpy-2.2.4          | 7.6 MB    | ######7                                                                       |   9% 
+libopenblas-0.3.29   | 5.6 MB    | #######2                                                                      |   9% [Anumpy-2.2.4          | 7.6 MB    | ######9                                                                       |   9% 
+libopenblas-0.3.29   | 5.6 MB    | #######4                                                                      |  10% [Anumpy-2.2.4          | 7.6 MB    | #######1                                                                      |   9% numpy-2.2.4          | 7.6 MB    | #######2                                                                      |   9% 
+libopenblas-0.3.29   | 5.6 MB    | #######6                                                                      |  10% [A
+
+libgfortran5-14.2.0  | 1.4 MB    | #########################################################8                    |  75% [A[Anumpy-2.2.4          | 7.6 MB    | #######4                                                                      |  10% 
+
+libgfortran5-14.2.0  | 1.4 MB    | ############################################################4                 |  78% [A[A
+libopenblas-0.3.29   | 5.6 MB    | #######8                                                                      |  10% [Anumpy-2.2.4          | 7.6 MB    | #######5                                                                      |  10% numpy-2.2.4          | 7.6 MB    | #######7                                                                      |  10% 
+libopenblas-0.3.29   | 5.6 MB    | ########                                                                      |  11% [A
+
+libgfortran5-14.2.0  | 1.4 MB    | ##############################################################1               |  81% [A[Anumpy-2.2.4          | 7.6 MB    | #######9                                                                      |  10% 
+libopenblas-0.3.29   | 5.6 MB    | ########3                                                                     |  11% [A
+
+libgfortran5-14.2.0  | 1.4 MB    | ###############################################################8              |  83% [A[A
+libopenblas-0.3.29   | 5.6 MB    | ########5                                                                     |  11% [Anumpy-2.2.4          | 7.6 MB    | ########2                                                                     |  11% 
+
+libgfortran5-14.2.0  | 1.4 MB    | #################################################################5            |  85% [A[Anumpy-2.2.4          | 7.6 MB    | ########3                                                                     |  11% 
+libopenblas-0.3.29   | 5.6 MB    | ########7                                                                     |  11% [Anumpy-2.2.4          | 7.6 MB    | ########5                                                                     |  11% 
+
+libgfortran5-14.2.0  | 1.4 MB    | ###################################################################3          |  87% [A[A
+libopenblas-0.3.29   | 5.6 MB    | ########9                                                                     |  12% [A
+
+libgfortran5-14.2.0  | 1.4 MB    | #####################################################################         |  90% [A[Anumpy-2.2.4          | 7.6 MB    | ########8                                                                     |  11% 
+libopenblas-0.3.29   | 5.6 MB    | #########1                                                                    |  12% [A
+
+libgfortran5-14.2.0  | 1.4 MB    | ######################################################################7       |  92% [A[A
+libopenblas-0.3.29   | 5.6 MB    | #########3                                                                    |  12% [Anumpy-2.2.4          | 7.6 MB    | #########                                                                     |  12% 
+
+libgfortran5-14.2.0  | 1.4 MB    | #######################################################################6      |  93% [A[Anumpy-2.2.4          | 7.6 MB    | #########1                                                                    |  12% 
+libopenblas-0.3.29   | 5.6 MB    | #########5                                                                    |  12% [A
+
+libgfortran5-14.2.0  | 1.4 MB    | ########################################################################4     |  94% [A[A
+
+libgfortran5-14.2.0  | 1.4 MB    | #########################################################################3    |  95% [A[Anumpy-2.2.4          | 7.6 MB    | #########3                                                                    |  12% 
+libopenblas-0.3.29   | 5.6 MB    | #########8                                                                    |  13% [A
+
+libgfortran5-14.2.0  | 1.4 MB    | ##########################################################################2   |  96% [A[Anumpy-2.2.4          | 7.6 MB    | #########4                                                                    |  12% 
+
+libgfortran5-14.2.0  | 1.4 MB    | ###########################################################################   |  97% [A[A
+libopenblas-0.3.29   | 5.6 MB    | ##########                                                                    |  13% [Anumpy-2.2.4          | 7.6 MB    | #########6                                                                    |  13% 
+
+libgfortran5-14.2.0  | 1.4 MB    | ###########################################################################9  |  99% [A[A
+
+libgfortran5-14.2.0  | 1.4 MB    | ############################################################################7 | 100% [A[A
+
+libgfortran5-14.2.0  | 1.4 MB    | ############################################################################# | 100% [A[A
+
+libgfortran5-14.2.0  | 1.4 MB    | ############################################################################# | 100% [A[Anumpy-2.2.4          | 7.6 MB    | #########7                                                                    |  13% 
+libopenblas-0.3.29   | 5.6 MB    | ##########2                                                                   |  13% [Anumpy-2.2.4          | 7.6 MB    | #########9                                                                    |  13% 
+libopenblas-0.3.29   | 5.6 MB    | ##########4                                                                   |  14% [Anumpy-2.2.4          | 7.6 MB    | ##########1                                                                   |  13% 
+libopenblas-0.3.29   | 5.6 MB    | ##########6                                                                   |  14% [Anumpy-2.2.4          | 7.6 MB    | ##########4                                                                   |  14% 
+libopenblas-0.3.29   | 5.6 MB    | ##########8                                                                   |  14% [A
+libopenblas-0.3.29   | 5.6 MB    | ###########                                                                   |  14% [Anumpy-2.2.4          | 7.6 MB    | ##########7                                                                   |  14% 
+libopenblas-0.3.29   | 5.6 MB    | ###########2                                                                  |  15% [Anumpy-2.2.4          | 7.6 MB    | ##########9                                                                   |  14% 
+libopenblas-0.3.29   | 5.6 MB    | ###########5                                                                  |  15% [Anumpy-2.2.4          | 7.6 MB    | ###########                                                                   |  14% 
+libopenblas-0.3.29   | 5.6 MB    | ###########7                                                                  |  15% [Anumpy-2.2.4          | 7.6 MB    | ###########3                                                                  |  15% 
+libopenblas-0.3.29   | 5.6 MB    | ###########9                                                                  |  16% [Anumpy-2.2.4          | 7.6 MB    | ###########5                                                                  |  15% 
+libopenblas-0.3.29   | 5.6 MB    | ############1                                                                 |  16% [Anumpy-2.2.4          | 7.6 MB    | ###########6                                                                  |  15% numpy-2.2.4          | 7.6 MB    | ###########8                                                                  |  15% 
+libopenblas-0.3.29   | 5.6 MB    | ############3                                                                 |  16% [Anumpy-2.2.4          | 7.6 MB    | ############                                                                  |  16% 
+libopenblas-0.3.29   | 5.6 MB    | ############5                                                                 |  16% [Anumpy-2.2.4          | 7.6 MB    | ############1                                                                 |  16% 
+libopenblas-0.3.29   | 5.6 MB    | ############7                                                                 |  17% [Anumpy-2.2.4          | 7.6 MB    | ############3                                                                 |  16% 
+libopenblas-0.3.29   | 5.6 MB    | #############                                                                 |  17% [Anumpy-2.2.4          | 7.6 MB    | ############4                                                                 |  16% 
+libopenblas-0.3.29   | 5.6 MB    | #############2                                                                |  17% [Anumpy-2.2.4          | 7.6 MB    | ############6                                                                 |  16% 
+libopenblas-0.3.29   | 5.6 MB    | #############4                                                                |  17% [Anumpy-2.2.4          | 7.6 MB    | ############8                                                                 |  17% numpy-2.2.4          | 7.6 MB    | ############9                                                                 |  17% 
+libopenblas-0.3.29   | 5.6 MB    | #############6                                                                |  18% [Anumpy-2.2.4          | 7.6 MB    | #############1                                                                |  17% 
+libopenblas-0.3.29   | 5.6 MB    | #############8                                                                |  18% [Anumpy-2.2.4          | 7.6 MB    | #############2                                                                |  17% 
+libopenblas-0.3.29   | 5.6 MB    | ##############                                                                |  18% [A
+libopenblas-0.3.29   | 5.6 MB    | ##############2                                                               |  19% [Anumpy-2.2.4          | 7.6 MB    | #############5                                                                |  18% 
+libopenblas-0.3.29   | 5.6 MB    | ##############4                                                               |  19% [Anumpy-2.2.4          | 7.6 MB    | #############7                                                                |  18% 
+libopenblas-0.3.29   | 5.6 MB    | ##############7                                                               |  19% [Anumpy-2.2.4          | 7.6 MB    | #############9                                                                |  18% numpy-2.2.4          | 7.6 MB    | ##############                                                                |  18% 
+libopenblas-0.3.29   | 5.6 MB    | ##############9                                                               |  19% [Anumpy-2.2.4          | 7.6 MB    | ##############2                                                               |  18% 
+libopenblas-0.3.29   | 5.6 MB    | ###############1                                                              |  20% [A
+libopenblas-0.3.29   | 5.6 MB    | ###############3                                                              |  20% [Anumpy-2.2.4          | 7.6 MB    | ##############5                                                               |  19% 
+libopenblas-0.3.29   | 5.6 MB    | ###############5                                                              |  20% [Anumpy-2.2.4          | 7.6 MB    | ##############6                                                               |  19% 
+libopenblas-0.3.29   | 5.6 MB    | ###############7                                                              |  20% [Anumpy-2.2.4          | 7.6 MB    | ##############8                                                               |  19% 
+libopenblas-0.3.29   | 5.6 MB    | ###############9                                                              |  21% [Anumpy-2.2.4          | 7.6 MB    | ###############                                                               |  20% 
+libopenblas-0.3.29   | 5.6 MB    | ################1                                                             |  21% [Anumpy-2.2.4          | 7.6 MB    | ###############1                                                              |  20% numpy-2.2.4          | 7.6 MB    | ###############4                                                              |  20% 
+libopenblas-0.3.29   | 5.6 MB    | ################6                                                             |  22% [A
+libopenblas-0.3.29   | 5.6 MB    | ################8                                                             |  22% [Anumpy-2.2.4          | 7.6 MB    | ###############8                                                              |  21% 
+libopenblas-0.3.29   | 5.6 MB    | #################                                                             |  22% [Anumpy-2.2.4          | 7.6 MB    | ###############9                                                              |  21% 
+libopenblas-0.3.29   | 5.6 MB    | #################2                                                            |  22% [Anumpy-2.2.4          | 7.6 MB    | ################1                                                             |  21% 
+libopenblas-0.3.29   | 5.6 MB    | #################4                                                            |  23% [Anumpy-2.2.4          | 7.6 MB    | ################2                                                             |  21% 
+libopenblas-0.3.29   | 5.6 MB    | #################6                                                            |  23% [Anumpy-2.2.4          | 7.6 MB    | ################4                                                             |  21% numpy-2.2.4          | 7.6 MB    | ################7                                                             |  22% 
+libopenblas-0.3.29   | 5.6 MB    | ##################1                                                           |  24% [Anumpy-2.2.4          | 7.6 MB    | ################9                                                             |  22% 
+libopenblas-0.3.29   | 5.6 MB    | ##################5                                                           |  24% [Anumpy-2.2.4          | 7.6 MB    | #################2                                                            |  22% numpy-2.2.4          | 7.6 MB    | #################3                                                            |  23% 
+libopenblas-0.3.29   | 5.6 MB    | ##################7                                                           |  24% [Anumpy-2.2.4          | 7.6 MB    | #################7                                                            |  23% 
+libopenblas-0.3.29   | 5.6 MB    | ###################1                                                          |  25% [A
+libopenblas-0.3.29   | 5.6 MB    | ###################3                                                          |  25% [Anumpy-2.2.4          | 7.6 MB    | ##################                                                            |  23% 
+libopenblas-0.3.29   | 5.6 MB    | ###################6                                                          |  25% [Anumpy-2.2.4          | 7.6 MB    | ##################1                                                           |  24% 
+libopenblas-0.3.29   | 5.6 MB    | ###################8                                                          |  26% [Anumpy-2.2.4          | 7.6 MB    | ##################3                                                           |  24% 
+libopenblas-0.3.29   | 5.6 MB    | ####################                                                          |  26% [Anumpy-2.2.4          | 7.6 MB    | ##################4                                                           |  24% numpy-2.2.4          | 7.6 MB    | ##################8                                                           |  24% 
+libopenblas-0.3.29   | 5.6 MB    | ####################6                                                         |  27% [Anumpy-2.2.4          | 7.6 MB    | ###################1                                                          |  25% 
+libopenblas-0.3.29   | 5.6 MB    | #####################                                                         |  27% [Anumpy-2.2.4          | 7.6 MB    | ###################4                                                          |  25% 
+libopenblas-0.3.29   | 5.6 MB    | #####################5                                                        |  28% [Anumpy-2.2.4          | 7.6 MB    | ###################7                                                          |  26% 
+libopenblas-0.3.29   | 5.6 MB    | #####################9                                                        |  29% [Anumpy-2.2.4          | 7.6 MB    | ####################                                                          |  26% 
+libopenblas-0.3.29   | 5.6 MB    | ######################3                                                       |  29% [Anumpy-2.2.4          | 7.6 MB    | ####################3                                                         |  26% 
+libopenblas-0.3.29   | 5.6 MB    | ######################8                                                       |  30% [Anumpy-2.2.4          | 7.6 MB    | ####################7                                                         |  27% 
+libopenblas-0.3.29   | 5.6 MB    | #######################2                                                      |  30% [Anumpy-2.2.4          | 7.6 MB    | ####################8                                                         |  27% 
+libopenblas-0.3.29   | 5.6 MB    | #######################4                                                      |  30% [Anumpy-2.2.4          | 7.6 MB    | #####################                                                         |  27% 
+libopenblas-0.3.29   | 5.6 MB    | #######################6                                                      |  31% [Anumpy-2.2.4          | 7.6 MB    | #####################1                                                        |  28% 
+libopenblas-0.3.29   | 5.6 MB    | #######################8                                                      |  31% [Anumpy-2.2.4          | 7.6 MB    | #####################3                                                        |  28% 
+libopenblas-0.3.29   | 5.6 MB    | ########################                                                      |  31% [Anumpy-2.2.4          | 7.6 MB    | #####################4                                                        |  28% 
+libopenblas-0.3.29   | 5.6 MB    | ########################2                                                     |  32% [Anumpy-2.2.4          | 7.6 MB    | #####################6                                                        |  28% 
+libopenblas-0.3.29   | 5.6 MB    | ########################5                                                     |  32% [A
+libopenblas-0.3.29   | 5.6 MB    | ########################7                                                     |  32% [Anumpy-2.2.4          | 7.6 MB    | #####################8                                                        |  28% numpy-2.2.4          | 7.6 MB    | #####################9                                                        |  29% 
+libopenblas-0.3.29   | 5.6 MB    | ########################9                                                     |  32% [A
+libopenblas-0.3.29   | 5.6 MB    | #########################1                                                    |  33% [Anumpy-2.2.4          | 7.6 MB    | ######################1                                                       |  29% 
+libopenblas-0.3.29   | 5.6 MB    | #########################3                                                    |  33% [Anumpy-2.2.4          | 7.6 MB    | ######################2                                                       |  29% 
+libopenblas-0.3.29   | 5.6 MB    | #########################5                                                    |  33% [Anumpy-2.2.4          | 7.6 MB    | ######################4                                                       |  29% 
+libopenblas-0.3.29   | 5.6 MB    | #########################7                                                    |  33% [A
+libopenblas-0.3.29   | 5.6 MB    | ##########################                                                    |  34% [Anumpy-2.2.4          | 7.6 MB    | ######################7                                                       |  30% 
+libopenblas-0.3.29   | 5.6 MB    | ##########################2                                                   |  34% [Anumpy-2.2.4          | 7.6 MB    | ######################9                                                       |  30% 
+libopenblas-0.3.29   | 5.6 MB    | ##########################4                                                   |  34% [Anumpy-2.2.4          | 7.6 MB    | #######################                                                       |  30% 
+libopenblas-0.3.29   | 5.6 MB    | ##########################6                                                   |  35% [A
+libopenblas-0.3.29   | 5.6 MB    | ##########################8                                                   |  35% [Anumpy-2.2.4          | 7.6 MB    | #######################2                                                      |  30% 
+libopenblas-0.3.29   | 5.6 MB    | ###########################                                                   |  35% [Anumpy-2.2.4          | 7.6 MB    | #######################3                                                      |  30% 
+libopenblas-0.3.29   | 5.6 MB    | ###########################2                                                  |  35% [Anumpy-2.2.4          | 7.6 MB    | #######################5                                                      |  31% 
+libopenblas-0.3.29   | 5.6 MB    | ###########################4                                                  |  36% [Anumpy-2.2.4          | 7.6 MB    | #######################7                                                      |  31% 
+libopenblas-0.3.29   | 5.6 MB    | ###########################7                                                  |  36% [Anumpy-2.2.4          | 7.6 MB    | #######################8                                                      |  31% 
+libopenblas-0.3.29   | 5.6 MB    | ###########################9                                                  |  36% [Anumpy-2.2.4          | 7.6 MB    | ########################                                                      |  31% 
+libopenblas-0.3.29   | 5.6 MB    | ############################1                                                 |  37% [A
+libopenblas-0.3.29   | 5.6 MB    | ############################3                                                 |  37% [Anumpy-2.2.4          | 7.6 MB    | ########################1                                                     |  31% 
+libopenblas-0.3.29   | 5.6 MB    | ############################5                                                 |  37% [Anumpy-2.2.4          | 7.6 MB    | ########################3                                                     |  32% 
+libopenblas-0.3.29   | 5.6 MB    | ############################7                                                 |  37% [Anumpy-2.2.4          | 7.6 MB    | ########################4                                                     |  32% 
+libopenblas-0.3.29   | 5.6 MB    | ############################9                                                 |  38% [Anumpy-2.2.4          | 7.6 MB    | ########################6                                                     |  32% 
+libopenblas-0.3.29   | 5.6 MB    | #############################1                                                |  38% [Anumpy-2.2.4          | 7.6 MB    | ########################8                                                     |  32% 
+libopenblas-0.3.29   | 5.6 MB    | #############################4                                                |  38% [A
+libopenblas-0.3.29   | 5.6 MB    | #############################6                                                |  38% [Anumpy-2.2.4          | 7.6 MB    | ########################9                                                     |  32% 
+libopenblas-0.3.29   | 5.6 MB    | #############################8                                                |  39% [Anumpy-2.2.4          | 7.6 MB    | #########################1                                                    |  33% 
+libopenblas-0.3.29   | 5.6 MB    | ##############################                                                |  39% [Anumpy-2.2.4          | 7.6 MB    | #########################2                                                    |  33% 
+libopenblas-0.3.29   | 5.6 MB    | ##############################2                                               |  39% [Anumpy-2.2.4          | 7.6 MB    | #########################4                                                    |  33% 
+libopenblas-0.3.29   | 5.6 MB    | ##############################4                                               |  40% [A
+libopenblas-0.3.29   | 5.6 MB    | ##############################6                                               |  40% [Anumpy-2.2.4          | 7.6 MB    | #########################6                                                    |  33% 
+libopenblas-0.3.29   | 5.6 MB    | ##############################9                                               |  40% [Anumpy-2.2.4          | 7.6 MB    | #########################7                                                    |  33% 
+libopenblas-0.3.29   | 5.6 MB    | ###############################3                                              |  41% [Anumpy-2.2.4          | 7.6 MB    | #########################9                                                    |  34% 
+libopenblas-0.3.29   | 5.6 MB    | ###############################5                                              |  41% [Anumpy-2.2.4          | 7.6 MB    | ##########################                                                    |  34% 
+libopenblas-0.3.29   | 5.6 MB    | ###############################7                                              |  41% [Anumpy-2.2.4          | 7.6 MB    | ##########################2                                                   |  34% 
+libopenblas-0.3.29   | 5.6 MB    | ###############################9                                              |  42% [Anumpy-2.2.4          | 7.6 MB    | ##########################3                                                   |  34% 
+libopenblas-0.3.29   | 5.6 MB    | ################################1                                             |  42% [A
+libopenblas-0.3.29   | 5.6 MB    | ################################3                                             |  42% [Anumpy-2.2.4          | 7.6 MB    | ##########################5                                                   |  34% 
+libopenblas-0.3.29   | 5.6 MB    | ################################6                                             |  42% [Anumpy-2.2.4          | 7.6 MB    | ##########################7                                                   |  35% 
+libopenblas-0.3.29   | 5.6 MB    | ################################8                                             |  43% [Anumpy-2.2.4          | 7.6 MB    | ##########################8                                                   |  35% 
+libopenblas-0.3.29   | 5.6 MB    | #################################                                             |  43% [A
+libopenblas-0.3.29   | 5.6 MB    | #################################2                                            |  43% [Anumpy-2.2.4          | 7.6 MB    | ###########################                                                   |  35% 
+libopenblas-0.3.29   | 5.6 MB    | #################################4                                            |  43% [Anumpy-2.2.4          | 7.6 MB    | ###########################1                                                  |  35% 
+libopenblas-0.3.29   | 5.6 MB    | #################################6                                            |  44% [Anumpy-2.2.4          | 7.6 MB    | ###########################3                                                  |  36% 
+libopenblas-0.3.29   | 5.6 MB    | #################################8                                            |  44% [Anumpy-2.2.4          | 7.6 MB    | ###########################5                                                  |  36% 
+libopenblas-0.3.29   | 5.6 MB    | ##################################1                                           |  44% [Anumpy-2.2.4          | 7.6 MB    | ###########################6                                                  |  36% 
+libopenblas-0.3.29   | 5.6 MB    | ##################################3                                           |  45% [A
+libopenblas-0.3.29   | 5.6 MB    | ##################################5                                           |  45% [Anumpy-2.2.4          | 7.6 MB    | ###########################8                                                  |  36% 
+libopenblas-0.3.29   | 5.6 MB    | ##################################7                                           |  45% [Anumpy-2.2.4          | 7.6 MB    | ###########################9                                                  |  36% 
+libopenblas-0.3.29   | 5.6 MB    | ##################################9                                           |  45% [A
+libopenblas-0.3.29   | 5.6 MB    | ###################################1                                          |  46% [Anumpy-2.2.4          | 7.6 MB    | ############################1                                                 |  37% 
+libopenblas-0.3.29   | 5.6 MB    | ###################################3                                          |  46% [Anumpy-2.2.4          | 7.6 MB    | ############################2                                                 |  37% 
+libopenblas-0.3.29   | 5.6 MB    | ###################################5                                          |  46% [Anumpy-2.2.4          | 7.6 MB    | ############################4                                                 |  37% 
+libopenblas-0.3.29   | 5.6 MB    | ###################################8                                          |  47% [Anumpy-2.2.4          | 7.6 MB    | ############################6                                                 |  37% 
+libopenblas-0.3.29   | 5.6 MB    | ####################################                                          |  47% [Anumpy-2.2.4          | 7.6 MB    | ############################7                                                 |  37% 
+libopenblas-0.3.29   | 5.6 MB    | ####################################4                                         |  47% [A
+libopenblas-0.3.29   | 5.6 MB    | ####################################6                                         |  48% [Anumpy-2.2.4          | 7.6 MB    | #############################                                                 |  38% 
+libopenblas-0.3.29   | 5.6 MB    | ####################################8                                         |  48% [A
+libopenblas-0.3.29   | 5.6 MB    | #####################################                                         |  48% [Anumpy-2.2.4          | 7.6 MB    | #############################2                                                |  38% 
+libopenblas-0.3.29   | 5.6 MB    | #####################################2                                        |  48% [Anumpy-2.2.4          | 7.6 MB    | #############################3                                                |  38% numpy-2.2.4          | 7.6 MB    | #############################5                                                |  38% 
+libopenblas-0.3.29   | 5.6 MB    | #####################################5                                        |  49% [Anumpy-2.2.4          | 7.6 MB    | #############################7                                                |  39% 
+libopenblas-0.3.29   | 5.6 MB    | #####################################7                                        |  49% [Anumpy-2.2.4          | 7.6 MB    | #############################8                                                |  39% 
+libopenblas-0.3.29   | 5.6 MB    | ######################################1                                       |  50% [Anumpy-2.2.4          | 7.6 MB    | ##############################                                                |  39% 
+libopenblas-0.3.29   | 5.6 MB    | ######################################3                                       |  50% [Anumpy-2.2.4          | 7.6 MB    | ##############################1                                               |  39% 
+libopenblas-0.3.29   | 5.6 MB    | ######################################7                                       |  50% [Anumpy-2.2.4          | 7.6 MB    | ##############################3                                               |  39% 
+libopenblas-0.3.29   | 5.6 MB    | #######################################                                       |  51% [Anumpy-2.2.4          | 7.6 MB    | ##############################5                                               |  40% 
+libopenblas-0.3.29   | 5.6 MB    | #######################################4                                      |  51% [Anumpy-2.2.4          | 7.6 MB    | ##############################6                                               |  40% 
+libopenblas-0.3.29   | 5.6 MB    | #######################################8                                      |  52% [Anumpy-2.2.4          | 7.6 MB    | ##############################8                                               |  40% 
+libopenblas-0.3.29   | 5.6 MB    | ########################################2                                     |  52% [Anumpy-2.2.4          | 7.6 MB    | ##############################9                                               |  40% 
+libopenblas-0.3.29   | 5.6 MB    | ########################################7                                     |  53% [Anumpy-2.2.4          | 7.6 MB    | ###############################1                                              |  40% numpy-2.2.4          | 7.6 MB    | ###############################2                                              |  41% 
+libopenblas-0.3.29   | 5.6 MB    | #########################################1                                    |  53% [Anumpy-2.2.4          | 7.6 MB    | ###############################4                                              |  41% 
+libopenblas-0.3.29   | 5.6 MB    | #########################################5                                    |  54% [Anumpy-2.2.4          | 7.6 MB    | ###############################6                                              |  41% 
+libopenblas-0.3.29   | 5.6 MB    | #########################################9                                    |  55% [Anumpy-2.2.4          | 7.6 MB    | ###############################7                                              |  41% numpy-2.2.4          | 7.6 MB    | ###############################9                                              |  41% 
+libopenblas-0.3.29   | 5.6 MB    | ##########################################4                                   |  55% [A
+libopenblas-0.3.29   | 5.6 MB    | ##########################################8                                   |  56% [Anumpy-2.2.4          | 7.6 MB    | ################################                                              |  42% 
+libopenblas-0.3.29   | 5.6 MB    | ###########################################2                                  |  56% [Anumpy-2.2.4          | 7.6 MB    | ################################4                                             |  42% numpy-2.2.4          | 7.6 MB    | ################################5                                             |  42% 
+libopenblas-0.3.29   | 5.6 MB    | ###########################################6                                  |  57% [A
+libopenblas-0.3.29   | 5.6 MB    | ###########################################9                                  |  57% [Anumpy-2.2.4          | 7.6 MB    | ################################7                                             |  42% 
+libopenblas-0.3.29   | 5.6 MB    | ############################################1                                 |  57% [Anumpy-2.2.4          | 7.6 MB    | ################################8                                             |  43% 
+libopenblas-0.3.29   | 5.6 MB    | ############################################3                                 |  58% [A
+libopenblas-0.3.29   | 5.6 MB    | ############################################5                                 |  58% [Anumpy-2.2.4          | 7.6 MB    | #################################                                             |  43% 
+libopenblas-0.3.29   | 5.6 MB    | ############################################7                                 |  58% [A
+libopenblas-0.3.29   | 5.6 MB    | ############################################9                                 |  58% [Anumpy-2.2.4          | 7.6 MB    | #################################1                                            |  43% 
+libopenblas-0.3.29   | 5.6 MB    | #############################################1                                |  59% [Anumpy-2.2.4          | 7.6 MB    | #################################3                                            |  43% 
+libopenblas-0.3.29   | 5.6 MB    | #############################################3                                |  59% [A
+libopenblas-0.3.29   | 5.6 MB    | #############################################6                                |  59% [Anumpy-2.2.4          | 7.6 MB    | #################################5                                            |  44% 
+libopenblas-0.3.29   | 5.6 MB    | #############################################8                                |  60% [A
+libopenblas-0.3.29   | 5.6 MB    | ##############################################                                |  60% [Anumpy-2.2.4          | 7.6 MB    | #################################6                                            |  44% 
+libopenblas-0.3.29   | 5.6 MB    | ##############################################2                               |  60% [A
+libopenblas-0.3.29   | 5.6 MB    | ##############################################4                               |  60% [Anumpy-2.2.4          | 7.6 MB    | #################################8                                            |  44% 
+libopenblas-0.3.29   | 5.6 MB    | ##############################################6                               |  61% [Anumpy-2.2.4          | 7.6 MB    | #################################9                                            |  44% 
+libopenblas-0.3.29   | 5.6 MB    | ##############################################8                               |  61% [A
+libopenblas-0.3.29   | 5.6 MB    | ###############################################1                              |  61% [Anumpy-2.2.4          | 7.6 MB    | ##################################1                                           |  44% 
+libopenblas-0.3.29   | 5.6 MB    | ###############################################5                              |  62% [A
+libopenblas-0.3.29   | 5.6 MB    | ###############################################7                              |  62% [Anumpy-2.2.4          | 7.6 MB    | ##################################4                                           |  45% 
+libopenblas-0.3.29   | 5.6 MB    | ################################################1                             |  63% [Anumpy-2.2.4          | 7.6 MB    | ##################################6                                           |  45% 
+libopenblas-0.3.29   | 5.6 MB    | ################################################5                             |  63% [Anumpy-2.2.4          | 7.6 MB    | ##################################7                                           |  45% 
+libopenblas-0.3.29   | 5.6 MB    | #################################################                             |  64% [Anumpy-2.2.4          | 7.6 MB    | ##################################9                                           |  45% 
+libopenblas-0.3.29   | 5.6 MB    | #################################################4                            |  64% [Anumpy-2.2.4          | 7.6 MB    | ###################################2                                          |  46% 
+libopenblas-0.3.29   | 5.6 MB    | #################################################8                            |  65% [Anumpy-2.2.4          | 7.6 MB    | ###################################4                                          |  46% 
+libopenblas-0.3.29   | 5.6 MB    | ##################################################2                           |  65% [Anumpy-2.2.4          | 7.6 MB    | ###################################5                                          |  46% 
+libopenblas-0.3.29   | 5.6 MB    | ##################################################7                           |  66% [Anumpy-2.2.4          | 7.6 MB    | ###################################7                                          |  46% 
+libopenblas-0.3.29   | 5.6 MB    | ##################################################9                           |  66% [Anumpy-2.2.4          | 7.6 MB    | ####################################                                          |  47% 
+libopenblas-0.3.29   | 5.6 MB    | ####################################################2                         |  68% [Anumpy-2.2.4          | 7.6 MB    | ####################################1                                         |  47% 
+libopenblas-0.3.29   | 5.6 MB    | ####################################################8                         |  69% [Anumpy-2.2.4          | 7.6 MB    | ####################################5                                         |  47% 
+libopenblas-0.3.29   | 5.6 MB    | #####################################################2                        |  69% [Anumpy-2.2.4          | 7.6 MB    | ####################################6                                         |  48% 
+libopenblas-0.3.29   | 5.6 MB    | #####################################################9                        |  70% [Anumpy-2.2.4          | 7.6 MB    | ####################################9                                         |  48% 
+libopenblas-0.3.29   | 5.6 MB    | ######################################################3                       |  71% [A
+libopenblas-0.3.29   | 5.6 MB    | ######################################################9                       |  71% [Anumpy-2.2.4          | 7.6 MB    | #####################################3                                        |  48% numpy-2.2.4          | 7.6 MB    | #####################################4                                        |  49% 
+libopenblas-0.3.29   | 5.6 MB    | #######################################################6                      |  72% [Anumpy-2.2.4          | 7.6 MB    | #####################################6                                        |  49% 
+libopenblas-0.3.29   | 5.6 MB    | ########################################################                      |  73% [Anumpy-2.2.4          | 7.6 MB    | #####################################7                                        |  49% 
+libopenblas-0.3.29   | 5.6 MB    | ########################################################4                     |  73% [Anumpy-2.2.4          | 7.6 MB    | #####################################9                                        |  49% 
+libopenblas-0.3.29   | 5.6 MB    | ########################################################9                     |  74% [Anumpy-2.2.4          | 7.6 MB    | ######################################                                        |  49% 
+libopenblas-0.3.29   | 5.6 MB    | #########################################################3                    |  74% [Anumpy-2.2.4          | 7.6 MB    | ######################################4                                       |  50% 
+libopenblas-0.3.29   | 5.6 MB    | #########################################################7                    |  75% [A
+libopenblas-0.3.29   | 5.6 MB    | ##########################################################6                   |  76% [Anumpy-2.2.4          | 7.6 MB    | ######################################7                                       |  50% 
+libopenblas-0.3.29   | 5.6 MB    | ###########################################################2                  |  77% [Anumpy-2.2.4          | 7.6 MB    | #######################################                                       |  51% 
+libopenblas-0.3.29   | 5.6 MB    | ###########################################################8                  |  78% [Anumpy-2.2.4          | 7.6 MB    | #######################################3                                      |  51% 
+libopenblas-0.3.29   | 5.6 MB    | ############################################################5                 |  79% [A
+libopenblas-0.3.29   | 5.6 MB    | #############################################################1                |  79% [Anumpy-2.2.4          | 7.6 MB    | #######################################6                                      |  52% 
+libopenblas-0.3.29   | 5.6 MB    | ##############################################################                |  81% [Anumpy-2.2.4          | 7.6 MB    | #######################################9                                      |  52% 
+libopenblas-0.3.29   | 5.6 MB    | ##############################################################8               |  82% [Anumpy-2.2.4          | 7.6 MB    | ########################################3                                     |  52% 
+libopenblas-0.3.29   | 5.6 MB    | ###############################################################7              |  83% [Anumpy-2.2.4          | 7.6 MB    | ########################################6                                     |  53% 
+libopenblas-0.3.29   | 5.6 MB    | ################################################################5             |  84% [A
+libopenblas-0.3.29   | 5.6 MB    | #################################################################2            |  85% [Anumpy-2.2.4          | 7.6 MB    | ########################################9                                     |  53% numpy-2.2.4          | 7.6 MB    | #########################################2                                    |  54% 
+libopenblas-0.3.29   | 5.6 MB    | ##################################################################2           |  86% [Anumpy-2.2.4          | 7.6 MB    | #########################################5                                    |  54% 
+libopenblas-0.3.29   | 5.6 MB    | ###################################################################5          |  88% [A
+libopenblas-0.3.29   | 5.6 MB    | ####################################################################4         |  89% [Anumpy-2.2.4          | 7.6 MB    | #########################################8                                    |  54% 
+libopenblas-0.3.29   | 5.6 MB    | #####################################################################2        |  90% [Anumpy-2.2.4          | 7.6 MB    | ##########################################2                                   |  55% 
+libopenblas-0.3.29   | 5.6 MB    | ######################################################################1       |  91% [Anumpy-2.2.4          | 7.6 MB    | ##########################################5                                   |  55% 
+libopenblas-0.3.29   | 5.6 MB    | ######################################################################9       |  92% [Anumpy-2.2.4          | 7.6 MB    | ##########################################8                                   |  56% 
+libopenblas-0.3.29   | 5.6 MB    | ########################################################################      |  94% [Anumpy-2.2.4          | 7.6 MB    | ###########################################1                                  |  56% 
+libopenblas-0.3.29   | 5.6 MB    | ########################################################################8     |  95% [A
+libopenblas-0.3.29   | 5.6 MB    | #########################################################################7    |  96% [Anumpy-2.2.4          | 7.6 MB    | ###########################################4                                  |  56% numpy-2.2.4          | 7.6 MB    | ###########################################7                                  |  57% 
+libopenblas-0.3.29   | 5.6 MB    | ##########################################################################5   |  97% [Anumpy-2.2.4          | 7.6 MB    | ############################################                                  |  57% 
+libopenblas-0.3.29   | 5.6 MB    | ###########################################################################6  |  98% [A
+libopenblas-0.3.29   | 5.6 MB    | ############################################################################# | 100% [A
+libopenblas-0.3.29   | 5.6 MB    | ############################################################################# | 100% [Anumpy-2.2.4          | 7.6 MB    | ############################################7                                 |  58% numpy-2.2.4          | 7.6 MB    | #############################################2                                |  59% numpy-2.2.4          | 7.6 MB    | #############################################5                                |  59% numpy-2.2.4          | 7.6 MB    | #############################################8                                |  60% numpy-2.2.4          | 7.6 MB    | ##############################################1                               |  60% numpy-2.2.4          | 7.6 MB    | ##############################################6                               |  61% numpy-2.2.4          | 7.6 MB    | ###############################################1                              |  61% numpy-2.2.4          | 7.6 MB    | ###############################################5                              |  62% numpy-2.2.4          | 7.6 MB    | ################################################                              |  62% numpy-2.2.4          | 7.6 MB    | ################################################5                             |  63% numpy-2.2.4          | 7.6 MB    | #################################################1                            |  64% numpy-2.2.4          | 7.6 MB    | #################################################6                            |  64% numpy-2.2.4          | 7.6 MB    | ##################################################2                           |  65% numpy-2.2.4          | 7.6 MB    | ##################################################7                           |  66% numpy-2.2.4          | 7.6 MB    | ###################################################5                          |  67% numpy-2.2.4          | 7.6 MB    | ####################################################1                         |  68% numpy-2.2.4          | 7.6 MB    | ####################################################7                         |  69% numpy-2.2.4          | 7.6 MB    | #####################################################4                        |  69% numpy-2.2.4          | 7.6 MB    | ######################################################                        |  70% numpy-2.2.4          | 7.6 MB    | ######################################################6                       |  71% numpy-2.2.4          | 7.6 MB    | #######################################################6                      |  72% numpy-2.2.4          | 7.6 MB    | ########################################################2                     |  73% numpy-2.2.4          | 7.6 MB    | ########################################################7                     |  74% numpy-2.2.4          | 7.6 MB    | #########################################################2                    |  74% numpy-2.2.4          | 7.6 MB    | ##########################################################                    |  75% numpy-2.2.4          | 7.6 MB    | ##########################################################6                   |  76% numpy-2.2.4          | 7.6 MB    | ###########################################################1                  |  77% numpy-2.2.4          | 7.6 MB    | ###########################################################9                  |  78% numpy-2.2.4          | 7.6 MB    | ############################################################5                 |  79% numpy-2.2.4          | 7.6 MB    | #############################################################3                |  80% numpy-2.2.4          | 7.6 MB    | ##############################################################1               |  81% numpy-2.2.4          | 7.6 MB    | ##############################################################9               |  82% numpy-2.2.4          | 7.6 MB    | ###############################################################8              |  83% numpy-2.2.4          | 7.6 MB    | ################################################################6             |  84% numpy-2.2.4          | 7.6 MB    | #################################################################4            |  85% numpy-2.2.4          | 7.6 MB    | ##################################################################2           |  86% numpy-2.2.4          | 7.6 MB    | ###################################################################           |  87% numpy-2.2.4          | 7.6 MB    | ###################################################################6          |  88% numpy-2.2.4          | 7.6 MB    | ####################################################################2         |  89% numpy-2.2.4          | 7.6 MB    | ####################################################################9         |  89% numpy-2.2.4          | 7.6 MB    | #####################################################################3        |  90% numpy-2.2.4          | 7.6 MB    | #####################################################################8        |  91% numpy-2.2.4          | 7.6 MB    | ######################################################################3       |  91% numpy-2.2.4          | 7.6 MB    | ######################################################################6       |  92% numpy-2.2.4          | 7.6 MB    | ######################################################################9       |  92% numpy-2.2.4          | 7.6 MB    | #######################################################################2      |  93% numpy-2.2.4          | 7.6 MB    | #######################################################################5      |  93% numpy-2.2.4          | 7.6 MB    | #######################################################################9      |  93% numpy-2.2.4          | 7.6 MB    | ########################################################################2     |  94% numpy-2.2.4          | 7.6 MB    | ########################################################################7     |  94% numpy-2.2.4          | 7.6 MB    | #########################################################################     |  95% numpy-2.2.4          | 7.6 MB    | #########################################################################4    |  95% numpy-2.2.4          | 7.6 MB    | #########################################################################9    |  96% numpy-2.2.4          | 7.6 MB    | ##########################################################################4   |  97% numpy-2.2.4          | 7.6 MB    | ##########################################################################9   |  97% numpy-2.2.4          | 7.6 MB    | ###########################################################################2  |  98% numpy-2.2.4          | 7.6 MB    | ###########################################################################5  |  98% numpy-2.2.4          | 7.6 MB    | ############################################################################  |  99% numpy-2.2.4          | 7.6 MB    | ############################################################################3 |  99% numpy-2.2.4          | 7.6 MB    | ############################################################################6 | 100% numpy-2.2.4          | 7.6 MB    | ############################################################################# | 100% numpy-2.2.4          | 7.6 MB    | ############################################################################# | 100% numpy-2.2.4          | 7.6 MB    | ############################################################################# | 100%                                                                                                                         
+                                                                                                                        [A
+
+                                                                                                                        [A[A
+
+
+                                                                                                                        [A[A[A
+
+
+
+                                                                                                                        [A[A[A[A
+
+
+
+
+                                                                                                                        [A[A[A[A[A
+
+
+
+
+
+                                                                                                                        [A[A[A[A[A[A
+
+
+
+
+
+
+                                                                                                                        [A[A[A[A[A[A[A
+Preparing transaction: - done
+Verifying transaction: | / done
+Executing transaction: \ done
+[?2004h(my_env) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda list[27mconda list
+[?2004l# packages in environment at /home/abhiram/conda/envs/my_env:
+#
+# Name                    Version                   Build  Channel
+_libgcc_mutex             0.1                 conda_forge    conda-forge
+_openmp_mutex             4.5                       2_gnu    conda-forge
+bzip2                     1.0.8                h4bc722e_7    conda-forge
+ca-certificates           2025.1.31            hbcca054_0    conda-forge
+ld_impl_linux-64          2.43                 h712a8e2_4    conda-forge
+libblas                   3.9.0           31_h59b9bed_openblas    conda-forge
+libcblas                  3.9.0           31_he106b2a_openblas    conda-forge
+libffi                    3.4.6                h2dba641_0    conda-forge
+libgcc                    14.2.0               h767d61c_2    conda-forge
+libgcc-ng                 14.2.0               h69a702a_2    conda-forge
+libgfortran               14.2.0               h69a702a_2    conda-forge
+libgfortran5              14.2.0               hf1ad2bd_2    conda-forge
+libgomp                   14.2.0               h767d61c_2    conda-forge
+liblapack                 3.9.0           31_h7ac8fdf_openblas    conda-forge
+liblzma                   5.6.4                hb9d3cd8_0    conda-forge
+libnsl                    2.0.1                hd590300_0    conda-forge
+libopenblas               0.3.29          pthreads_h94d23a6_0    conda-forge
+libsqlite                 3.49.1               hee588c1_2    conda-forge
+libstdcxx                 14.2.0               h8f9b012_2    conda-forge
+libuuid                   2.38.1               h0b41bf4_0    conda-forge
+libxcrypt                 4.4.36               hd590300_1    conda-forge
+libzlib                   1.3.1                hb9d3cd8_2    conda-forge
+ncurses                   6.5                  h2d0b736_3    conda-forge
+numpy                     2.2.4           py310hefbff90_0    conda-forge
+openssl                   3.4.1                h7b32b05_0    conda-forge
+pip                       25.0.1             pyh8b19718_0    conda-forge
+python                    3.10.16         he725a3c_1_cpython    conda-forge
+python_abi                3.10                    5_cp310    conda-forge
+readline                  8.2                  h8c095d6_2    conda-forge
+setuptools                75.8.2             pyhff2d567_0    conda-forge
+tk                        8.6.13          noxft_h4845f30_101    conda-forge
+tzdata                    2025a                h78e105d_0    conda-forge
+wheel                     0.45.1             pyhd8ed1ab_1    conda-forge
+[?2004h(my_env) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda update numpy -y[27mconda update numpy -y
+[?2004lChannels:
+ - conda-forge
+Platform: linux-64
+Collecting package metadata (repodata.json): - \ | / - \ | done
+Solving environment: - \ done
+
+
+==> WARNING: A newer version of conda exists. <==
+    current version: 24.11.3
+    latest version: 25.1.1
+
+Please update conda by running
+
+    $ conda update -n base -c conda-forge conda
+
+
+
+# All requested packages already installed.
+
+[?2004h(my_env) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda update conda -y[27mconda update conda -y
+[?2004l
+PackageNotInstalledError: Package is not installed in prefix.
+  prefix: /home/abhiram/conda/envs/my_env
+  package name: conda
+
+
+[?2004h(my_env) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda remove numpy -y[27mconda remove numpy -y
+[?2004lChannels:
+ - conda-forge
+Platform: linux-64
+Collecting package metadata (repodata.json): - \ | / - done
+Solving environment: | / done
+
+
+==> WARNING: A newer version of conda exists. <==
+    current version: 24.11.3
+    latest version: 25.1.1
+
+Please update conda by running
+
+    $ conda update -n base -c conda-forge conda
+
+
+
+## Package Plan ##
+
+  environment location: /home/abhiram/conda/envs/my_env
+
+  removed specs:
+    - numpy
+
+
+The following packages will be REMOVED:
+
+  libblas-3.9.0-31_h59b9bed_openblas
+  libcblas-3.9.0-31_he106b2a_openblas
+  libgfortran-14.2.0-h69a702a_2
+  libgfortran5-14.2.0-hf1ad2bd_2
+  liblapack-3.9.0-31_h7ac8fdf_openblas
+  libopenblas-0.3.29-pthreads_h94d23a6_0
+  libstdcxx-14.2.0-h8f9b012_2
+  numpy-2.2.4-py310hefbff90_0
+  python_abi-3.10-5_cp310
+
+
+
+Downloading and Extracting Packages:
+
+Preparing transaction: - done
+Verifying transaction: | done
+Executing transaction: - done
+[?2004h(my_env) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda config --set auto_update_conda False[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cconda config --set auto_update_conda False
+[?2004l[?2004h(my_env) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda config --show[27mconda config --show
+[?2004ladd_anaconda_token: True
+add_pip_as_python_dependency: True
+aggressive_update_packages:
+  - ca-certificates
+  - certifi
+  - openssl
+allow_conda_downgrades: False
+allow_cycles: True
+allow_non_channel_urls: False
+allow_softlinks: False
+allowlist_channels: []
+always_copy: False
+always_softlink: False
+always_yes: None
+anaconda_upload: None
+auto_activate_base: True
+auto_stack: 0
+auto_update_conda: False
+bld_path: 
+changeps1: True
+channel_alias: https://conda.anaconda.org
+channel_priority: flexible
+channel_settings: []
+channels:
+  - conda-forge
+client_ssl_cert: None
+client_ssl_cert_key: None
+clobber: False
+conda_build: {}
+console: classic
+create_default_packages: []
+croot: /home/abhiram/conda/conda-bld
+custom_channels:
+  pkgs/main: https://repo.anaconda.com
+  pkgs/r: https://repo.anaconda.com
+  pkgs/pro: https://repo.anaconda.com
+custom_multichannels:
+  defaults: 
+    - https://repo.anaconda.com/pkgs/main
+    - https://repo.anaconda.com/pkgs/r
+  local: 
+debug: False
+default_channels:
+  - https://repo.anaconda.com/pkgs/main
+  - https://repo.anaconda.com/pkgs/r
+default_python: 3.12
+default_threads: None
+denylist_channels: []
+deps_modifier: not_set
+dev: False
+disallowed_packages: []
+download_only: False
+dry_run: False
+enable_private_envs: False
+env_prompt: ({default_env}) 
+envs_dirs:
+  - /home/abhiram/conda/envs
+  - /home/abhiram/.conda/envs
+envvars_force_uppercase: True
+error_upload_url: https://conda.io/conda-post/unexpected-error
+execute_threads: 1
+experimental: []
+extra_safety_checks: False
+fetch_threads: 5
+force: False
+force_32bit: False
+force_reinstall: False
+force_remove: False
+ignore_pinned: False
+json: False
+local_repodata_ttl: 1
+migrated_channel_aliases: []
+migrated_custom_channels: {}
+no_lock: False
+no_plugins: False
+non_admin_enabled: True
+notify_outdated_conda: True
+number_channel_notices: 5
+offline: False
+override_channels_enabled: True
+path_conflict: clobber
+pinned_packages: []
+pip_interop_enabled: False
+pkgs_dirs:
+  - /home/abhiram/conda/pkgs
+  - /home/abhiram/.conda/pkgs
+proxy_servers: {}
+quiet: False
+register_envs: True
+remote_backoff_factor: 1
+remote_connect_timeout_secs: 9.15
+remote_max_retries: 3
+remote_read_timeout_secs: 60.0
+repodata_fns:
+  - current_repodata.json
+  - repodata.json
+repodata_threads: None
+repodata_use_zst: True
+report_errors: None
+restore_free_channel: False
+rollback_enabled: True
+root_prefix: /home/abhiram/conda
+safety_checks: warn
+sat_solver: pycosat
+separate_format_cache: False
+shortcuts: True
+shortcuts_only: []
+show_channel_urls: None
+signing_metadata_url_base: None
+solver: libmamba
+solver_ignore_timestamps: False
+ssl_verify: True
+subdir: linux-64
+subdirs:
+  - linux-64
+  - noarch
+target_prefix_override: 
+trace: False
+track_features: []
+unsatisfiable_hints: True
+unsatisfiable_hints_check_depth: 2
+update_modifier: update_specs
+use_index_cache: False
+use_local: False
+use_only_tar_bz2: None
+verbosity: 0
+verify_threads: 1
+[?2004h(my_env) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda clean --all -y[27mconda clean --all -y
+[?2004lWill remove 95 (111.5 MB) tarball(s).
+Will remove 1 index cache(s).
+Will remove 15 (85.5 MB) package(s).
+There are no tempfile(s) to remove.
+There are no logfile(s) to remove.
+[?2004h(my_env) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda rename --name my_env --new-name new_env[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cconda rename --name my_env --new-name new_env
+[?2004lusage: conda [-h] [-v] [--no-plugins] [-V] COMMAND ...
+conda: error: unrecognized arguments: --new-name
+[?2004h(my_env) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda rename --name my_env --new-name new_env[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cconda rename --name my_env --new-name new_env[1P[1P[1P[1P[1P[1P[1P[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004lusage: conda [-h] [-v] [--no-plugins] [-V] COMMAND ...
+conda: error: unrecognized arguments: --new-name new_env
+[?2004h(my_env) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda rename --name my_env --new-name new_env[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cconda rename --name my_env --new-name new_env
+[?2004lusage: conda [-h] [-v] [--no-plugins] [-V] COMMAND ...
+conda: error: unrecognized arguments: --new-name
+[?2004h(my_env) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda run -n new_env python script.py[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cconda run -n new_env python script.py[C[C[1P[1P[1P[1@m[1@y
+[?2004lpython: can't open file '/home/abhiram/script.py': [Errno 2] No such file or directory
+
+ERROR conda.cli.main_run:execute(125): `conda run python script.py` failed. (See above for error)
+[?2004h(my_env) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mpwd[27mpwd
+[?2004l/home/abhiram
+[?2004h(my_env) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mecho "print('Hello from Conda environment')" > script.py[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cecho "print('Hello from Conda environment')" > script.py
+[?2004l[?2004h(my_env) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mls -l script.py[27mls -l script.py
+[?2004l-rw-r--r-- 1 abhiram abhiram 38 Mar 21 05:26 script.py
+[?2004h(my_env) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda run -n my_env python script.py[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cconda run -n my_env python script.py
+[?2004lHello from Conda environment
+
+[?2004h(my_env) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda notices[27mconda notices
+[?2004lRetrieving notices: - \ | / - done
+[?2004h(my_env) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda package --list[27mconda package --list
+[?2004lusage: conda [-h] [-v] [--no-plugins] [-V] COMMAND ...
+conda: error: unrecognized arguments: --list
+[?2004h(my_env) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda list[27mconda list
+[?2004l# packages in environment at /home/abhiram/conda/envs/my_env:
+#
+# Name                    Version                   Build  Channel
+_libgcc_mutex             0.1                 conda_forge    conda-forge
+_openmp_mutex             4.5                       2_gnu    conda-forge
+bzip2                     1.0.8                h4bc722e_7    conda-forge
+ca-certificates           2025.1.31            hbcca054_0    conda-forge
+ld_impl_linux-64          2.43                 h712a8e2_4    conda-forge
+libffi                    3.4.6                h2dba641_0    conda-forge
+libgcc                    14.2.0               h767d61c_2    conda-forge
+libgcc-ng                 14.2.0               h69a702a_2    conda-forge
+libgomp                   14.2.0               h767d61c_2    conda-forge
+liblzma                   5.6.4                hb9d3cd8_0    conda-forge
+libnsl                    2.0.1                hd590300_0    conda-forge
+libsqlite                 3.49.1               hee588c1_2    conda-forge
+libuuid                   2.38.1               h0b41bf4_0    conda-forge
+libxcrypt                 4.4.36               hd590300_1    conda-forge
+libzlib                   1.3.1                hb9d3cd8_2    conda-forge
+ncurses                   6.5                  h2d0b736_3    conda-forge
+openssl                   3.4.1                h7b32b05_0    conda-forge
+pip                       25.0.1             pyh8b19718_0    conda-forge
+python                    3.10.16         he725a3c_1_cpython    conda-forge
+readline                  8.2                  h8c095d6_2    conda-forge
+setuptools                75.8.2             pyhff2d567_0    conda-forge
+tk                        8.6.13          noxft_h4845f30_101    conda-forge
+tzdata                    2025a                h78e105d_0    conda-forge
+wheel                     0.45.1             pyhd8ed1ab_1    conda-forge
+[?2004h(my_env) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda repoquery search numpy[27mconda repoquery search numpy
+[?2004lCollecting package metadata: - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - \ | / - done
+ Name  Version Build                                         Channel     Subdir  
+──────────────────────────────────────────────────────────────────────────────────
+ numpy 2.2.4   py313h17eae1a_0                 (+  4 builds) conda-forge linux-64
+ numpy 2.2.3   py311h5d046bc_0                 (+  4 builds) conda-forge linux-64
+ numpy 2.2.2   py313h17eae1a_0                 (+  4 builds) conda-forge linux-64
+ numpy 2.2.1   py313hb30382a_0                 (+  4 builds) conda-forge linux-64
+ numpy 2.2.0   py313hb30382a_0                 (+  4 builds) conda-forge linux-64
+ numpy 2.1.3   py313hb01392b_0                 (+  4 builds) conda-forge linux-64
+ numpy 2.1.2   py310hd6e36ab_0                 (+  4 builds) conda-forge linux-64
+ numpy 2.1.1   py313h4bf6692_0                 (+  3 builds) conda-forge linux-64
+ numpy 2.1.0   py313h4bf6692_1                 (+  6 builds) conda-forge linux-64
+ numpy 2.0.2   py310hd6e36ab_0                 (+  7 builds) conda-forge linux-64
+ numpy 2.0.1   py39h2fd3214_0                  (+  3 builds) conda-forge linux-64
+ numpy 2.0.0   py312h22e1c76_0                 (+  3 builds) conda-forge linux-64
+ numpy 1.9.3   py35_blas_openblas_203          (+ 46 builds) conda-forge linux-64
+ numpy 1.8.2   py36_blas_openblas_201          (+  7 builds) conda-forge linux-64
+ numpy 1.7.2   py34_blas_openblas_202          (+  2 builds) conda-forge linux-64
+ numpy 1.26.4  py39h6dedee3_0                  (+  4 builds) conda-forge linux-64
+ numpy 1.26.3  py310hb13e2d6_0                 (+  4 builds) conda-forge linux-64
+ numpy 1.26.2  py39h6dedee3_0                  (+  4 builds) conda-forge linux-64
+ numpy 1.26.0  py39h6dedee3_0                  (+  7 builds) conda-forge linux-64
+ numpy 1.25.2  py310ha4c1d20_0                 (+  3 builds) conda-forge linux-64
+ numpy 1.25.1  py39h6183b62_0                  (+  3 builds) conda-forge linux-64
+ numpy 1.25.0  py311h64a7726_0                 (+  3 builds) conda-forge linux-64
+ numpy 1.24.4  py39h6183b62_0                  (+  5 builds) conda-forge linux-64
+ numpy 1.24.3  py310ha4c1d20_0                 (+  5 builds) conda-forge linux-64
+ numpy 1.24.2  py39h7360e5f_0                  (+  5 builds) conda-forge linux-64
+ numpy 1.24.1  py311h8e6699e_0                 (+ 11 builds) conda-forge linux-64
+ numpy 1.24.0  py310h08bbf29_0                 (+  5 builds) conda-forge linux-64
+ numpy 1.23.5  py39h4fa106f_0                  (+  5 builds) conda-forge linux-64
+ numpy 1.23.4  py38h7042d01_0                  (+ 10 builds) conda-forge linux-64
+ numpy 1.23.3  py38h10123e4_0                  (+  4 builds) conda-forge linux-64
+ numpy 1.23.2  py39hf05da4a_0                  (+  4 builds) conda-forge linux-64
+ numpy 1.23.1  py38h10123e4_0                  (+  4 builds) conda-forge linux-64
+ numpy 1.23.0  py39hf05da4a_0                  (+  4 builds) conda-forge linux-64
+ numpy 1.22.4  py39hceb6dda_0                  (+  4 builds) conda-forge linux-64
+ numpy 1.22.3  py38h649d9f0_2                  (+ 15 builds) conda-forge linux-64
+ numpy 1.22.2  py39h91f2184_0                  (+  2 builds) conda-forge linux-64
+ numpy 1.22.1  py39h91f2184_0                  (+  2 builds) conda-forge linux-64
+ numpy 1.22.0  py39h91f2184_0                  (+  5 builds) conda-forge linux-64
+ numpy 1.21.6  py39h264d414_0                  (+  5 builds) conda-forge linux-64
+ numpy 1.21.5  py310h647a097_0                 (+ 10 builds) conda-forge linux-64
+ numpy 1.21.4  py39hdbf815f_0                  (+  4 builds) conda-forge linux-64
+ numpy 1.21.3  py39hdbf815f_0                  (+  8 builds) conda-forge linux-64
+ numpy 1.21.2  py39hdbf815f_0                  (+  3 builds) conda-forge linux-64
+ numpy 1.21.1  py39hdbf815f_0                  (+  3 builds) conda-forge linux-64
+ numpy 1.21.0  py39hdbf815f_0                  (+  3 builds) conda-forge linux-64
+ numpy 1.20.3  py37h038b26d_0                  (+ 13 builds) conda-forge linux-64
+ numpy 1.20.2  py39hdbf815f_0                  (+  3 builds) conda-forge linux-64
+ numpy 1.20.1  py37h620df1f_0                  (+  3 builds) conda-forge linux-64
+ numpy 1.20.0  py39hdbf815f_0                  (+  3 builds) conda-forge linux-64
+ numpy 1.19.5  py37haa41c4c_1                  (+ 21 builds) conda-forge linux-64
+ numpy 1.19.4  py39hdbf815f_2                  (+ 12 builds) conda-forge linux-64
+ numpy 1.19.2  py39h2bb7b6c_1                  (+ 12 builds) conda-forge linux-64
+ numpy 1.19.1  py36he0f5f23_1                  (+ 11 builds) conda-forge linux-64
+ numpy 1.19.0  py37h8960a57_0                  (+  3 builds) conda-forge linux-64
+ numpy 1.18.5  py38h8854b6b_0                  (+  3 builds) conda-forge linux-64
+ numpy 1.18.4  py36h7314795_0                  (+  3 builds) conda-forge linux-64
+ numpy 1.18.1  py38h95a1406_0                  (+  6 builds) conda-forge linux-64
+ numpy 1.17.5  py38h95a1406_0                  (+  5 builds) conda-forge linux-64
+ numpy 1.17.3  py38h95a1406_0                  (+  2 builds) conda-forge linux-64
+ numpy 1.17.2  py37h95a1406_0                  (+  1 builds) conda-forge linux-64
+ numpy 1.17.1  py37h95a1406_0                  (+  1 builds) conda-forge linux-64
+ numpy 1.17.0  py37h95a1406_0                  (+  1 builds) conda-forge linux-64
+ numpy 1.16.6  py38h18fd61f_0                  (+  2 builds) conda-forge linux-64
+ numpy 1.16.5  py37h95a1406_0                  (+  6 builds) conda-forge linux-64
+ numpy 1.16.4  py37h95a1406_0                  (+  2 builds) conda-forge linux-64
+ numpy 1.16.3  py37he5ce36f_0                  (+  2 builds) conda-forge linux-64
+ numpy 1.16.2  py37h8b7e671_1                  (+  8 builds) conda-forge linux-64
+ numpy 1.16.1  py37_blas_openblash1522bff_0    (+  2 builds) conda-forge linux-64
+ numpy 1.16.0  py37_blas_openblash1522bff_1000 (+  2 builds) conda-forge linux-64
+ numpy 1.15.4  py27_blas_openblash1522bff_1000 (+ 11 builds) conda-forge linux-64
+ numpy 1.15.3  py36_blas_openblash1522bff_1000 (+  5 builds) conda-forge linux-64
+ numpy 1.15.2  py36_blas_openblashb06ca3d_1    (+ 17 builds) conda-forge linux-64
+ numpy 1.15.1  py37_blas_openblashd3ea46f_1    (+  6 builds) conda-forge linux-64
+ numpy 1.15.0  py37_blas_openblashd3ea46f_200  (+  3 builds) conda-forge linux-64
+ numpy 1.14.6  py36_blas_openblashb06ca3d_0    (+ 22 builds) conda-forge linux-64
+ numpy 1.14.5  py35_blas_openblashd3ea46f_201  (+ 12 builds) conda-forge linux-64
+ numpy 1.14.4  py36_blas_openblash24bf2e0_200  (+  2 builds) conda-forge linux-64
+ numpy 1.14.3  py36_blas_openblas_200          (+  2 builds) conda-forge linux-64
+ numpy 1.14.2  py36_blas_openblas_200          (+  2 builds) conda-forge linux-64
+ numpy 1.14.1  py35_blas_openblas_200          (+  2 builds) conda-forge linux-64
+ numpy 1.14.0  py36_blas_openblas_200          (+  3 builds) conda-forge linux-64
+ numpy 1.13.3  py27_blas_openblashb06ca3d_1    (+ 13 builds) conda-forge linux-64
+ numpy 1.13.2  py36_blas_openblas_200          (+  2 builds) conda-forge linux-64
+ numpy 1.13.1  py27_blas_openblas_200          (+  7 builds) conda-forge linux-64
+ numpy 1.13.0  py35_blas_openblas_200          (+  3 builds) conda-forge linux-64
+ numpy 1.12.1  py36_blas_openblas_201          (+ 13 builds) conda-forge linux-64
+ numpy 1.12.0  py34_blas_openblas_200          (+  3 builds) conda-forge linux-64
+ numpy 1.11.3  py35_blas_openblashd3ea46f_205  (+ 31 builds) conda-forge linux-64
+ numpy 1.11.2  py35_blas_openblas_202          (+  8 builds) conda-forge linux-64
+ numpy 1.11.1  py34_blas_openblas_201          (+  8 builds) conda-forge linux-64
+ numpy 1.11.0  py27_blas_openblas_200          (+  5 builds) conda-forge linux-64
+ numpy 1.10.4  py27_blas_openblas_201          (+ 18 builds) conda-forge linux-64
+
+[?2004h(my_env) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda doctor[27mconda doctor
+[?2004lEnvironment Health Report for: /home/abhiram/conda/envs/my_env
+
+✅ There are no packages with altered files.
+
+✅ The environment is listed in the environments.txt file.
+
+✅ There are no packages with missing files.
+
+[?2004h(my_env) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda deactivate[27m^C[?2004l[?2004h[?2004l
+[?2004h(my_env) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda deactivate[27mconda deactivate
+[?2004l[?2004h(base) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda remove --name new_env --all -y[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cconda remove --name new_env --all -y
+[?2004l
+EnvironmentLocationNotFound: Not a conda environment: /home/abhiram/conda/envs/new_env
+
+[?2004h(base) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mconda remove --name my_env --all -y[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cconda remove --name my_env --all -y
+[?2004l
+Remove all packages in environment /home/abhiram/conda/envs/my_env:
+
+
+## Package Plan ##
+
+  environment location: /home/abhiram/conda/envs/my_env
+
+
+The following packages will be REMOVED:
+
+  _libgcc_mutex-0.1-conda_forge
+  _openmp_mutex-4.5-2_gnu
+  bzip2-1.0.8-h4bc722e_7
+  ca-certificates-2025.1.31-hbcca054_0
+  ld_impl_linux-64-2.43-h712a8e2_4
+  libffi-3.4.6-h2dba641_0
+  libgcc-14.2.0-h767d61c_2
+  libgcc-ng-14.2.0-h69a702a_2
+  libgomp-14.2.0-h767d61c_2
+  liblzma-5.6.4-hb9d3cd8_0
+  libnsl-2.0.1-hd590300_0
+  libsqlite-3.49.1-hee588c1_2
+  libuuid-2.38.1-h0b41bf4_0
+  libxcrypt-4.4.36-hd590300_1
+  libzlib-1.3.1-hb9d3cd8_2
+  ncurses-6.5-h2d0b736_3
+  openssl-3.4.1-h7b32b05_0
+  pip-25.0.1-pyh8b19718_0
+  python-3.10.16-he725a3c_1_cpython
+  readline-8.2-h8c095d6_2
+  setuptools-75.8.2-pyhff2d567_0
+  tk-8.6.13-noxft_h4845f30_101
+  tzdata-2025a-h78e105d_0
+  wheel-0.45.1-pyhd8ed1ab_1
+
+
+
+Downloading and Extracting Packages:
+
+Preparing transaction: - done
+Verifying transaction: | done
+Executing transaction: - \ | done
+[?2004h(base) ]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ exit
+[?2004lexit
+
+Script done on 2025-03-21 05:41:34+00:00 [COMMAND_EXIT_CODE="0"]

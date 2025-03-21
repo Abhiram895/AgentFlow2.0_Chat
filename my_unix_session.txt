@@ -1,0 +1,774 @@
+Script started on 2025-03-20 16:22:00+00:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="120" LINES="30"]
+To run a command as administrator (user "root"), use "sudo <command>".
+See "man sudo_root" for details.
+
+[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mpwd[27mpwd
+[?2004l/home/abhiram
+[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mls[27mls
+[?2004lmy_unix_session.txt
+[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mls -l[27mls -l
+[?2004ltotal 0
+-rw-r--r-- 1 abhiram abhiram 0 Mar 20 16:22 my_unix_session.txt
+[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mls -a[27mls -a
+[?2004l[0m[01;34m.[0m  [01;34m..[0m  .bash_history  .bash_logout  .bashrc  [01;34m.cache[0m  [01;34m.landscape[0m  .motd_shown  .profile  my_unix_session.txt
+[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mcd foldername[27mcd foldername
+[?2004lbash: cd: foldername: No such file or directory
+[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mcd ..[27mcd ..
+[?2004l[?2004h]0;abhiram@TIGER06666: /home[01;32mabhiram@TIGER06666[00m:[01;34m/home[00m$ [7mcd /[27mcd /
+[?2004l[?2004h]0;abhiram@TIGER06666: /[01;32mabhiram@TIGER06666[00m:[01;34m/[00m$ [7mcd ~[27mcd ~
+[?2004l[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mmkdir my_folder[27mmkdir my_folder
+[?2004l[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mrmdir my_folder[27mrmdir my_folder
+[?2004l[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mrm -r my_folder[27mrm -r my_folder
+[?2004lrm: cannot remove 'my_folder': No such file or directory
+[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mtouch file.txt[27mtouch file.txt
+[?2004l[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mcp file.txt copy.txt[27mcp file.txt copy.txt
+[?2004l[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mmv file.txt newfile.txt[27mmv file.txt newfile.txt
+[?2004l[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mrm file.txt[27mrm file.txt
+[?2004lrm: cannot remove 'file.txt': No such file or directory
+[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mfind . -name "file.txt"[27mfind . -name "file.txt"
+[?2004l[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mcat file.txt[27mcat file.txt
+[?2004lcat: file.txt: No such file or directory
+[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mless file.txt[27mless file.txt
+[?2004lfile.txt: No such file or directory
+[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mhead -5 file.txt[27mhead -5 file.txt
+[?2004lhead: cannot open 'file.txt' for reading: No such file or directory
+[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mtail -5 file.txt[27mtail -5 file.txt
+[?2004ltail: cannot open 'file.txt' for reading: No such file or directory
+[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mnano file.txt[27mnano file.txt
+[?2004l[?2004h[?1049h[22;0;0t[1;30r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[39;49m(B[m[H[2J[28;55H(B[0;7m[ New File ](B[m[H(B[0;7m  GNU nano 7.2                                            file.txt                                                      [1;119H(B[m[29d(B[0;7m^G(B[m Help[29;16H(B[0;7m^O(B[m Write Out   (B[0;7m^W(B[m Where Is    (B[0;7m^K(B[m Cut[29;61H(B[0;7m^T(B[m Execute     (B[0;7m^C(B[m Location    (B[0;7mM-U(B[m Undo[106G(B[0;7mM-A(B[m Set Mark[30d(B[0;7m^X(B[m Exit[30;16H(B[0;7m^R(B[m Read File   (B[0;7m^\(B[m Replace     (B[0;7m^U(B[m Paste[61G(B[0;7m^J(B[m Justify     (B[0;7m^/(B[m Go To Line  (B[0;7mM-E(B[m Redo[106G(B[0;7mM-6(B[m Copy[2d[?12l[?25h[?25l[28d[J[30d[?12l[?25h[30;1H[?1049l[23;0;0t[?1l>[?2004l[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mvim file.txt[27mvim file.txt
+[?2004l[?1049h[22;0;0t[>4;2m[?1h=[?2004h[?1004h[1;30r[?12h[?12l[22;2t[22;1t[27m[23m[29m[m[H[2J[?25l[30;1H"file.txt" [New][2;1H▽[6n[2;1H  [3;1HPzz\[0%m[6n[3;1H           [1;1H[>c]10;?]11;?[2;1H[94m~                                                                                                                       [3;1H~                                                                                                                       [4;1H~                                                                                                                       [5;1H~                                                                                                                       [6;1H~                                                                                                                       [7;1H~                                                                                                                       [8;1H~                                                                                                                       [9;1H~                                                                                                                       [10;1H~                                                                                                                       [11;1H~                                                                                                                       [12;1H~                                                                                                                       [13;1H~                                                                                                                       [14;1H~                                                                                                                       [15;1H~                                                                                                                       [16;1H~                                                                                                                       [17;1H~                                                                                                                       [18;1H~                                                                                                                       [19;1H~                                                                                                                       [20;1H~                                                                                                                       [21;1H~                                                                                                                       [22;1H~                                                                                                                       [23;1H~                                                                                                                       [24;1H~                                                                                                                       [25;1H~                                                                                                                       [26;1H~                                                                                                                       [27;1H~                                                                                                                       [28;1H~                                                                                                                       [29;1H~                                                                                                                       [m[30;103H0,0-1[9CAll[1;1H[?25h[?4m[?12$p[?25l[30;93H~@k[1;1H[30;93H   [1;1H[?25h[?25l[30;93H~@k[1;1H[30;93H   [1;1H[?25h[?25l[30;93H~@k[1;1H[30;93H   [1;1H[?25h[?25l[30;93H~@k[1;1H[30;93H   [1;1H[?25h[?25l[30;93H~@k[1;1H[30;93H   [1;1H[?25h[?25l[30;93H~@k[1;1H[30;93H   [1;1H[?25h[?25l[30;93H~@k[1;1H[30;93H   [1;1H[?25h[?25l[30;93H~@k[1;1H[30;93H   [1;1H[?25h[?25l[30;93H~@k[1;1H[30;93H   [1;1H[?25h[?25l[30;93H~@k[1;1H[30;93H   [1;1H[?25h[?25l[30;93H^[[1;1H[30;93H  [1;1H[30;93H^[[1;1H[30;93H  [1;1H[?25h[?25l[30;93H^[[1;1H[30;93H  [1;1H[30;93H^[[1;1H[30;93H  [1;1H[?25h[?25l[30;93H^[[1;1H[30;93H  [1;1H[30;93H^[[1;1H[30;93H  [1;1H[?25h[?25l[30;93H^[[1;1H[30;93H  [1;1H[30;93H^[[1;1H[30;93H  [1;1H[?25h[?25l[30;93H:[1;1H[30;1H[K[30;1H:[?25hq[?25l[?2004l[>4;m[23;2t[23;1t[30;1H[K[30;1H[?1004l[?2004l[?1l>[?1049l[23;0;0t[?25h[>4;m[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mgrep "word" file.txt[27mgrep "word" file.txt
+[?2004lgrep: file.txt: No such file or directory
+[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mgrep -i "word" file.txt[27mgrep -i "word" file.txt
+[?2004lgrep: file.txt: No such file or directory
+[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mgrep -r "word" /path[27mgrep -r "word" /path
+[?2004lgrep: /path: No such file or directory
+[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mwhoami[27mwhoami
+[?2004labhiram
+[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mid[27mid
+[?2004luid=1000(abhiram) gid=1000(abhiram) groups=1000(abhiram),4(adm),20(dialout),24(cdrom),25(floppy),27(sudo),29(audio),30(dip),44(video),46(plugdev),100(users),107(netdev)
+[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mchmod 755 file.txt[27mchmod 755 file.txt
+[?2004lchmod: cannot access 'file.txt': No such file or directory
+[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mtop[27mtop
+[?2004l[?1h=[?25l[H[2J(B[mtop - 16:31:16 up  1:29,  1 user,  load average: 0.03, 0.01, 0.00(B[m[39;49m(B[m[39;49m[K
+Tasks:(B[m[39;49m[1m  25 (B[m[39;49mtotal,(B[m[39;49m[1m   1 (B[m[39;49mrunning,(B[m[39;49m[1m  24 (B[m[39;49msleeping,(B[m[39;49m[1m   0 (B[m[39;49mstopped,(B[m[39;49m[1m   0 (B[m[39;49mzombie(B[m[39;49m(B[m[39;49m[K
+%Cpu(s):(B[m[39;49m[1m  0.0 (B[m[39;49mus,(B[m[39;49m[1m  1.2 (B[m[39;49msy,(B[m[39;49m[1m  0.0 (B[m[39;49mni,(B[m[39;49m[1m 98.8 (B[m[39;49mid,(B[m[39;49m[1m  0.0 (B[m[39;49mwa,(B[m[39;49m[1m  0.0 (B[m[39;49mhi,(B[m[39;49m[1m  0.0 (B[m[39;49msi,(B[m[39;49m[1m  0.0 (B[m[39;49mst(B[m[39;49m(B[m (B[m[39;49m(B[m[39;49m[K
+MiB Mem :(B[m[39;49m[1m   7674.8 (B[m[39;49mtotal,(B[m[39;49m[1m   7127.4 (B[m[39;49mfree,(B[m[39;49m[1m    587.3 (B[m[39;49mused,(B[m[39;49m[1m    178.4 (B[m[39;49mbuff/cache(B[m[39;49m(B[m (B[m[39;49m(B[m    (B[m[39;49m(B[m[39;49m[K
+MiB Swap:(B[m[39;49m[1m   2048.0 (B[m[39;49mtotal,(B[m[39;49m[1m   2048.0 (B[m[39;49mfree,(B[m[39;49m[1m      0.0 (B[m[39;49mused.(B[m[39;49m[1m   7087.5 (B[m[39;49mavail Mem (B[m[39;49m(B[m[39;49m[K
+[K
+[7m    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND                                          (B[m[39;49m[K
+(B[m      1 root      20   0   21664  12776   9508 S   0.0   0.2   0:00.70 systemd                                          (B[m[39;49m[K
+(B[m      2 root      20   0    2776   1924   1796 S   0.0   0.0   0:00.00 init-systemd(Ub                                  (B[m[39;49m[K
+(B[m      7 root      20   0    2776    132    132 S   0.0   0.0   0:00.00 init                                             (B[m[39;49m[K
+(B[m     52 root      19  -1   50448  16208  15104 S   0.0   0.2   0:00.47 systemd-journal                                  (B[m[39;49m[K
+(B[m     93 root      20   0   24388   6508   4900 S   0.0   0.1   0:00.48 systemd-udevd                                    (B[m[39;49m[K
+(B[m    107 systemd+  20   0   21452  11952   9760 S   0.0   0.2   0:00.20 systemd-resolve                                  (B[m[39;49m[K
+(B[m    108 systemd+  20   0   91020   6516   5668 S   0.0   0.1   0:00.19 systemd-timesyn                                  (B[m[39;49m[K
+(B[m    174 root      20   0    4236   2604   2372 S   0.0   0.0   0:00.02 cron                                             (B[m[39;49m[K
+(B[m    175 message+  20   0    9528   5152   4528 S   0.0   0.1   0:00.13 dbus-daemon                                      (B[m[39;49m[K
+(B[m    188 root      20   0   17976   8288   7272 S   0.0   0.1   0:00.14 systemd-logind                                   (B[m[39;49m[K
+(B[m    191 root      20   0 1755840  15940   9348 S   0.0   0.2   0:00.55 wsl-pro-service                                  (B[m[39;49m[K
+(B[m    211 root      20   0    3160   1076    992 S   0.0   0.0   0:00.01 agetty                                           (B[m[39;49m[K
+(B[m    215 syslog    20   0  222508   7200   4368 S   0.0   0.1   0:00.15 rsyslogd                                         (B[m[39;49m[K
+(B[m    217 root      20   0    3116   1228   1144 S   0.0   0.0   0:00.01 agetty                                           (B[m[39;49m[K
+(B[m    223 root      20   0  107008  22744  12952 S   0.0   0.3   0:00.12 unattended-upgr                                  (B[m[39;49m[K
+(B[m    311 root      20   0    6684   4464   3688 S   0.0   0.1   0:00.01 login                                            (B[m[39;49m[K
+(B[m    402 abhiram   20   0   20060  11252   9364 S   0.0   0.1   0:00.09 systemd                                          (B[m[39;49m[K
+(B[m    403 abhiram   20   0   21148   1728      0 S   0.0   0.0   0:00.00 (sd-pam)                                         (B[m[39;49m[K
+(B[m    416 abhiram   20   0    6056   4960   3452 S   0.0   0.1   0:00.01 bash                                             (B[m[39;49m[K
+(B[m    567 root      20   0    2784    212     80 S   0.0   0.0   0:00.00 SessionLeader                                    (B[m[39;49m[K
+(B[m    568 root      20   0    2784    216     80 S   0.0   0.0   0:00.02 Relay(569)                                       (B[m[39;49m[K
+(B[m    569 abhiram   20   0    6072   5312   3584 S   0.0   0.1   0:00.05 bash                                             (B[m[39;49m[K
+(B[m    590 abhiram   20   0    3144   1156   1064 S   0.0   0.0   0:00.04 script                                           (B[m[39;49m[K[H(B[mtop - 16:31:19 up  1:29,  1 user,  load average: 0.03, 0.01, 0.00(B[m[39;49m(B[m[39;49m[K
+
+%Cpu(s):(B[m[39;49m[1m  0.0 (B[m[39;49mus,(B[m[39;49m[1m  0.1 (B[m[39;49msy,(B[m[39;49m[1m  0.0 (B[m[39;49mni,(B[m[39;49m[1m 99.9 (B[m[39;49mid,(B[m[39;49m[1m  0.0 (B[m[39;49mwa,(B[m[39;49m[1m  0.0 (B[m[39;49mhi,(B[m[39;49m[1m  0.0 (B[m[39;49msi,(B[m[39;49m[1m  0.0 (B[m[39;49mst(B[m[39;49m(B[m (B[m[39;49m(B[m[39;49m[K
+
+
+[K
+
+(B[m    191 root      20   0 1755840  15940   9348 S   1.0   0.2   0:00.58 wsl-pro-service                                  (B[m[39;49m[K
+(B[m      1 root      20   0   21664  12776   9508 S   0.3   0.2   0:00.71 systemd                                          (B[m[39;49m[K
+(B[m    188 root      20   0   17976   8288   7272 S   0.3   0.1   0:00.15 systemd-logind                                   (B[m[39;49m[K
+(B[m      2 root      20   0    2776   1924   1796 S   0.0   0.0   0:00.00 init-systemd(Ub                                  (B[m[39;49m[K
+(B[m      7 root      20   0    2776    132    132 S   0.0   0.0   0:00.00 init                                             (B[m[39;49m[K
+(B[m     52 root      19  -1   50448  16208  15104 S   0.0   0.2   0:00.47 systemd-journal                                  (B[m[39;49m[K
+(B[m     93 root      20   0   24388   6508   4900 S   0.0   0.1   0:00.48 systemd-udevd                                    (B[m[39;49m[K
+(B[m    107 systemd+  20   0   21452  11952   9760 S   0.0   0.2   0:00.20 systemd-resolve                                  (B[m[39;49m[K
+(B[m    108 systemd+  20   0   91020   6516   5668 S   0.0   0.1   0:00.19 systemd-timesyn                                  (B[m[39;49m[K
+(B[m    174 root      20   0    4236   2604   2372 S   0.0   0.0   0:00.02 cron                                             (B[m[39;49m[K
+(B[m    175 message+  20   0    9528   5152   4528 S   0.0   0.1   0:00.13 dbus-daemon                                      (B[m[39;49m[K
+
+
+
+
+
+
+
+
+
+
+
+[H(B[mtop - 16:31:22 up  1:29,  1 user,  load average: 0.03, 0.01, 0.00(B[m[39;49m(B[m[39;49m[K
+
+%Cpu(s):(B[m[39;49m[1m  0.0 (B[m[39;49mus,(B[m[39;49m[1m  0.0 (B[m[39;49msy,(B[m[39;49m[1m  0.0 (B[m[39;49mni,(B[m[39;49m[1m100.0 (B[m[39;49mid,(B[m[39;49m[1m  0.0 (B[m[39;49mwa,(B[m[39;49m[1m  0.0 (B[m[39;49mhi,(B[m[39;49m[1m  0.0 (B[m[39;49msi,(B[m[39;49m[1m  0.0 (B[m[39;49mst(B[m[39;49m(B[m (B[m[39;49m(B[m[39;49m[K
+
+
+[K
+
+(B[m[1m    636 abhiram   20   0    9272   5308   3176 R   0.7   0.1   0:00.04 top                                              (B[m[39;49m[K
+(B[m      1 root      20   0   21664  12776   9508 S   0.0   0.2   0:00.71 systemd                                          (B[m[39;49m[K
+(B[m      2 root      20   0    2776   1924   1796 S   0.0   0.0   0:00.00 init-systemd(Ub                                  (B[m[39;49m[K
+(B[m      7 root      20   0    2776    132    132 S   0.0   0.0   0:00.00 init                                             (B[m[39;49m[K
+(B[m     52 root      19  -1   50448  16208  15104 S   0.0   0.2   0:00.47 systemd-journal                                  (B[m[39;49m[K
+(B[m     93 root      20   0   24388   6508   4900 S   0.0   0.1   0:00.48 systemd-udevd                                    (B[m[39;49m[K
+(B[m    107 systemd+  20   0   21452  11952   9760 S   0.0   0.2   0:00.20 systemd-resolve                                  (B[m[39;49m[K
+(B[m    108 systemd+  20   0   91020   6516   5668 S   0.0   0.1   0:00.19 systemd-timesyn                                  (B[m[39;49m[K
+(B[m    174 root      20   0    4236   2604   2372 S   0.0   0.0   0:00.02 cron                                             (B[m[39;49m[K
+(B[m    175 message+  20   0    9528   5152   4528 S   0.0   0.1   0:00.13 dbus-daemon                                      (B[m[39;49m[K
+(B[m    188 root      20   0   17976   8288   7272 S   0.0   0.1   0:00.15 systemd-logind                                   (B[m[39;49m[K
+(B[m    191 root      20   0 1755840  15940   9348 S   0.0   0.2   0:00.58 wsl-pro-service                                  (B[m[39;49m[K
+(B[m    211 root      20   0    3160   1076    992 S   0.0   0.0   0:00.01 agetty                                           (B[m[39;49m[K
+(B[m    215 syslog    20   0  222508   7200   4368 S   0.0   0.1   0:00.15 rsyslogd                                         (B[m[39;49m[K
+(B[m    217 root      20   0    3116   1228   1144 S   0.0   0.0   0:00.01 agetty                                           (B[m[39;49m[K
+(B[m    223 root      20   0  107008  22744  12952 S   0.0   0.3   0:00.12 unattended-upgr                                  (B[m[39;49m[K
+(B[m    311 root      20   0    6684   4464   3688 S   0.0   0.1   0:00.01 login                                            (B[m[39;49m[K
+(B[m    402 abhiram   20   0   20060  11252   9364 S   0.0   0.1   0:00.09 systemd                                          (B[m[39;49m[K
+(B[m    403 abhiram   20   0   21148   1728      0 S   0.0   0.0   0:00.00 (sd-pam)                                         (B[m[39;49m[K
+(B[m    416 abhiram   20   0    6056   4960   3452 S   0.0   0.1   0:00.01 bash                                             (B[m[39;49m[K
+(B[m    567 root      20   0    2784    212     80 S   0.0   0.0   0:00.00 SessionLeader                                    (B[m[39;49m[K
+(B[m    568 root      20   0    2784    216     80 S   0.0   0.0   0:00.02 Relay(569)                                       (B[m[39;49m[K
+(B[m    569 abhiram   20   0    6072   5312   3584 S   0.0   0.1   0:00.05 bash                                             (B[m[39;49m[K[H(B[mtop - 16:31:25 up  1:29,  1 user,  load average: 0.02, 0.01, 0.00(B[m[39;49m(B[m[39;49m[K
+
+
+MiB Mem :(B[m[39;49m[1m   7674.8 (B[m[39;49mtotal,(B[m[39;49m[1m   7125.4 (B[m[39;49mfree,(B[m[39;49m[1m    589.2 (B[m[39;49mused,(B[m[39;49m[1m    178.4 (B[m[39;49mbuff/cache(B[m[39;49m(B[m (B[m[39;49m(B[m    (B[m[39;49m(B[m[39;49m[K
+MiB Swap:(B[m[39;49m[1m   2048.0 (B[m[39;49mtotal,(B[m[39;49m[1m   2048.0 (B[m[39;49mfree,(B[m[39;49m[1m      0.0 (B[m[39;49mused.(B[m[39;49m[1m   7085.5 (B[m[39;49mavail Mem (B[m[39;49m(B[m[39;49m[K
+[K
+
+(B[m    568 root      20   0    2784    216     80 S   0.7   0.0   0:00.04 Relay(569)                                       (B[m[39;49m[K
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(B[m    569 abhiram   20   0    6072   5312   3584 S   0.0   0.1   0:00.05 bash                                             (B[m[39;49m[K
+(B[m    590 abhiram   20   0    3144   1156   1064 S   0.0   0.0   0:00.04 script                                           (B[m[39;49m[K[H(B[mtop - 16:31:29 up  1:29,  1 user,  load average: 0.02, 0.01, 0.00(B[m[39;49m(B[m[39;49m[K
+
+%Cpu(s):(B[m[39;49m[1m  0.0 (B[m[39;49mus,(B[m[39;49m[1m  0.0 (B[m[39;49msy,(B[m[39;49m[1m  0.0 (B[m[39;49mni,(B[m[39;49m[1m 99.9 (B[m[39;49mid,(B[m[39;49m[1m  0.0 (B[m[39;49mwa,(B[m[39;49m[1m  0.0 (B[m[39;49mhi,(B[m[39;49m[1m  0.0 (B[m[39;49msi,(B[m[39;49m[1m  0.0 (B[m[39;49mst(B[m[39;49m(B[m (B[m[39;49m(B[m[39;49m[K
+
+
+[K
+
+(B[m      1 root      20   0   21664  12776   9508 S   0.0   0.2   0:00.71 systemd                                          (B[m[39;49m[K
+(B[m      2 root      20   0    2776   1924   1796 S   0.0   0.0   0:00.00 init-systemd(Ub                                  (B[m[39;49m[K
+(B[m      7 root      20   0    2776    132    132 S   0.0   0.0   0:00.00 init                                             (B[m[39;49m[K
+(B[m     52 root      19  -1   50448  16208  15104 S   0.0   0.2   0:00.47 systemd-journal                                  (B[m[39;49m[K
+(B[m     93 root      20   0   24388   6508   4900 S   0.0   0.1   0:00.48 systemd-udevd                                    (B[m[39;49m[K
+(B[m    107 systemd+  20   0   21452  11952   9760 S   0.0   0.2   0:00.20 systemd-resolve                                  (B[m[39;49m[K
+(B[m    108 systemd+  20   0   91020   6516   5668 S   0.0   0.1   0:00.19 systemd-timesyn                                  (B[m[39;49m[K
+(B[m    174 root      20   0    4236   2604   2372 S   0.0   0.0   0:00.02 cron                                             (B[m[39;49m[K
+(B[m    175 message+  20   0    9528   5152   4528 S   0.0   0.1   0:00.13 dbus-daemon                                      (B[m[39;49m[K
+(B[m    188 root      20   0   17976   8288   7272 S   0.0   0.1   0:00.15 systemd-logind                                   (B[m[39;49m[K
+(B[m    191 root      20   0 1755840  15940   9348 S   0.0   0.2   0:00.58 wsl-pro-service                                  (B[m[39;49m[K
+(B[m    211 root      20   0    3160   1076    992 S   0.0   0.0   0:00.01 agetty                                           (B[m[39;49m[K
+(B[m    215 syslog    20   0  222508   7200   4368 S   0.0   0.1   0:00.15 rsyslogd                                         (B[m[39;49m[K
+(B[m    217 root      20   0    3116   1228   1144 S   0.0   0.0   0:00.01 agetty                                           (B[m[39;49m[K
+(B[m    223 root      20   0  107008  22744  12952 S   0.0   0.3   0:00.12 unattended-upgr                                  (B[m[39;49m[K
+(B[m    311 root      20   0    6684   4464   3688 S   0.0   0.1   0:00.01 login                                            (B[m[39;49m[K
+(B[m    402 abhiram   20   0   20060  11252   9364 S   0.0   0.1   0:00.09 systemd                                          (B[m[39;49m[K
+(B[m    403 abhiram   20   0   21148   1728      0 S   0.0   0.0   0:00.00 (sd-pam)                                         (B[m[39;49m[K
+(B[m    416 abhiram   20   0    6056   4960   3452 S   0.0   0.1   0:00.01 bash                                             (B[m[39;49m[K
+(B[m    567 root      20   0    2784    212     80 S   0.0   0.0   0:00.00 SessionLeader                                    (B[m[39;49m[K
+(B[m    568 root      20   0    2784    216     80 S   0.0   0.0   0:00.04 Relay(569)                                       (B[m[39;49m[K
+
+[H(B[mtop - 16:31:32 up  1:29,  1 user,  load average: 0.02, 0.01, 0.00(B[m[39;49m(B[m[39;49m[K
+
+%Cpu(s):(B[m[39;49m[1m  0.0 (B[m[39;49mus,(B[m[39;49m[1m  0.0 (B[m[39;49msy,(B[m[39;49m[1m  0.0 (B[m[39;49mni,(B[m[39;49m[1m100.0 (B[m[39;49mid,(B[m[39;49m[1m  0.0 (B[m[39;49mwa,(B[m[39;49m[1m  0.0 (B[m[39;49mhi,(B[m[39;49m[1m  0.0 (B[m[39;49msi,(B[m[39;49m[1m  0.0 (B[m[39;49mst(B[m[39;49m(B[m (B[m[39;49m(B[m[39;49m[K
+
+
+[K
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[H(B[mtop - 16:31:35 up  1:29,  1 user,  load average: 0.02, 0.01, 0.00(B[m[39;49m(B[m[39;49m[K
+
+%Cpu(s):(B[m[39;49m[1m  0.0 (B[m[39;49mus,(B[m[39;49m[1m  0.0 (B[m[39;49msy,(B[m[39;49m[1m  0.0 (B[m[39;49mni,(B[m[39;49m[1m 99.9 (B[m[39;49mid,(B[m[39;49m[1m  0.0 (B[m[39;49mwa,(B[m[39;49m[1m  0.0 (B[m[39;49mhi,(B[m[39;49m[1m  0.0 (B[m[39;49msi,(B[m[39;49m[1m  0.0 (B[m[39;49mst(B[m[39;49m(B[m (B[m[39;49m(B[m[39;49m[K
+MiB Mem :(B[m[39;49m[1m   7674.8 (B[m[39;49mtotal,(B[m[39;49m[1m   7129.7 (B[m[39;49mfree,(B[m[39;49m[1m    585.0 (B[m[39;49mused,(B[m[39;49m[1m    178.4 (B[m[39;49mbuff/cache(B[m[39;49m(B[m (B[m[39;49m(B[m    (B[m[39;49m(B[m[39;49m[K
+MiB Swap:(B[m[39;49m[1m   2048.0 (B[m[39;49mtotal,(B[m[39;49m[1m   2048.0 (B[m[39;49mfree,(B[m[39;49m[1m      0.0 (B[m[39;49mused.(B[m[39;49m[1m   7089.7 (B[m[39;49mavail Mem (B[m[39;49m(B[m[39;49m[K
+[K
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[H(B[mtop - 16:31:38 up  1:29,  1 user,  load average: 0.02, 0.01, 0.00(B[m[39;49m(B[m[39;49m[K
+
+%Cpu(s):(B[m[39;49m[1m  0.0 (B[m[39;49mus,(B[m[39;49m[1m  0.0 (B[m[39;49msy,(B[m[39;49m[1m  0.0 (B[m[39;49mni,(B[m[39;49m[1m100.0 (B[m[39;49mid,(B[m[39;49m[1m  0.0 (B[m[39;49mwa,(B[m[39;49m[1m  0.0 (B[m[39;49mhi,(B[m[39;49m[1m  0.0 (B[m[39;49msi,(B[m[39;49m[1m  0.0 (B[m[39;49mst(B[m[39;49m(B[m (B[m[39;49m(B[m[39;49m[K
+MiB Mem :(B[m[39;49m[1m   7674.8 (B[m[39;49mtotal,(B[m[39;49m[1m   7129.5 (B[m[39;49mfree,(B[m[39;49m[1m    585.2 (B[m[39;49mused,(B[m[39;49m[1m    178.4 (B[m[39;49mbuff/cache(B[m[39;49m(B[m (B[m[39;49m(B[m    (B[m[39;49m(B[m[39;49m[K
+MiB Swap:(B[m[39;49m[1m   2048.0 (B[m[39;49mtotal,(B[m[39;49m[1m   2048.0 (B[m[39;49mfree,(B[m[39;49m[1m      0.0 (B[m[39;49mused.(B[m[39;49m[1m   7089.6 (B[m[39;49mavail Mem (B[m[39;49m(B[m[39;49m[K
+[K
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[H(B[mtop - 16:31:41 up  1:29,  1 user,  load average: 0.02, 0.01, 0.00(B[m[39;49m(B[m[39;49m[K
+
+
+MiB Mem :(B[m[39;49m[1m   7674.8 (B[m[39;49mtotal,(B[m[39;49m[1m   7129.8 (B[m[39;49mfree,(B[m[39;49m[1m    584.9 (B[m[39;49mused,(B[m[39;49m[1m    178.4 (B[m[39;49mbuff/cache(B[m[39;49m(B[m (B[m[39;49m(B[m    (B[m[39;49m(B[m[39;49m[K
+MiB Swap:(B[m[39;49m[1m   2048.0 (B[m[39;49mtotal,(B[m[39;49m[1m   2048.0 (B[m[39;49mfree,(B[m[39;49m[1m      0.0 (B[m[39;49mused.(B[m[39;49m[1m   7089.9 (B[m[39;49mavail Mem (B[m[39;49m(B[m[39;49m[K
+[K
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[H(B[mtop - 16:31:44 up  1:29,  1 user,  load average: 0.02, 0.01, 0.00(B[m[39;49m(B[m[39;49m[K
+
+
+MiB Mem :(B[m[39;49m[1m   7674.8 (B[m[39;49mtotal,(B[m[39;49m[1m   7127.8 (B[m[39;49mfree,(B[m[39;49m[1m    586.9 (B[m[39;49mused,(B[m[39;49m[1m    178.4 (B[m[39;49mbuff/cache(B[m[39;49m(B[m (B[m[39;49m(B[m    (B[m[39;49m(B[m[39;49m[K
+MiB Swap:(B[m[39;49m[1m   2048.0 (B[m[39;49mtotal,(B[m[39;49m[1m   2048.0 (B[m[39;49mfree,(B[m[39;49m[1m      0.0 (B[m[39;49mused.(B[m[39;49m[1m   7087.9 (B[m[39;49mavail Mem (B[m[39;49m(B[m[39;49m[K
+[K
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[H(B[mtop - 16:31:47 up  1:29,  1 user,  load average: 0.02, 0.01, 0.00(B[m[39;49m(B[m[39;49m[K
+
+
+
+
+[K
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[H(B[mtop - 16:31:50 up  1:29,  1 user,  load average: 0.02, 0.01, 0.00(B[m[39;49m(B[m[39;49m[K
+
+
+
+
+[K
+
+(B[m[1m    636 abhiram   20   0    9272   5308   3176 R   0.3   0.1   0:00.05 top                                              (B[m[39;49m[K
+(B[m      1 root      20   0   21664  12776   9508 S   0.0   0.2   0:00.71 systemd                                          (B[m[39;49m[K
+(B[m      2 root      20   0    2776   1924   1796 S   0.0   0.0   0:00.00 init-systemd(Ub                                  (B[m[39;49m[K
+(B[m      7 root      20   0    2776    132    132 S   0.0   0.0   0:00.00 init                                             (B[m[39;49m[K
+(B[m     52 root      19  -1   50448  16208  15104 S   0.0   0.2   0:00.47 systemd-journal                                  (B[m[39;49m[K
+(B[m     93 root      20   0   24388   6508   4900 S   0.0   0.1   0:00.48 systemd-udevd                                    (B[m[39;49m[K
+(B[m    107 systemd+  20   0   21452  11952   9760 S   0.0   0.2   0:00.20 systemd-resolve                                  (B[m[39;49m[K
+(B[m    108 systemd+  20   0   91020   6516   5668 S   0.0   0.1   0:00.19 systemd-timesyn                                  (B[m[39;49m[K
+(B[m    174 root      20   0    4236   2604   2372 S   0.0   0.0   0:00.02 cron                                             (B[m[39;49m[K
+(B[m    175 message+  20   0    9528   5152   4528 S   0.0   0.1   0:00.13 dbus-daemon                                      (B[m[39;49m[K
+(B[m    188 root      20   0   17976   8288   7272 S   0.0   0.1   0:00.15 systemd-logind                                   (B[m[39;49m[K
+(B[m    191 root      20   0 1755840  15940   9348 S   0.0   0.2   0:00.58 wsl-pro-service                                  (B[m[39;49m[K
+(B[m    211 root      20   0    3160   1076    992 S   0.0   0.0   0:00.01 agetty                                           (B[m[39;49m[K
+(B[m    215 syslog    20   0  222508   7200   4368 S   0.0   0.1   0:00.15 rsyslogd                                         (B[m[39;49m[K
+(B[m    217 root      20   0    3116   1228   1144 S   0.0   0.0   0:00.01 agetty                                           (B[m[39;49m[K
+(B[m    223 root      20   0  107008  22744  12952 S   0.0   0.3   0:00.12 unattended-upgr                                  (B[m[39;49m[K
+(B[m    311 root      20   0    6684   4464   3688 S   0.0   0.1   0:00.01 login                                            (B[m[39;49m[K
+(B[m    402 abhiram   20   0   20060  11252   9364 S   0.0   0.1   0:00.09 systemd                                          (B[m[39;49m[K
+(B[m    403 abhiram   20   0   21148   1728      0 S   0.0   0.0   0:00.00 (sd-pam)                                         (B[m[39;49m[K
+(B[m    416 abhiram   20   0    6056   4960   3452 S   0.0   0.1   0:00.01 bash                                             (B[m[39;49m[K
+(B[m    567 root      20   0    2784    212     80 S   0.0   0.0   0:00.00 SessionLeader                                    (B[m[39;49m[K
+(B[m    568 root      20   0    2784    216     80 S   0.0   0.0   0:00.04 Relay(569)                                       (B[m[39;49m[K
+(B[m    569 abhiram   20   0    6072   5312   3584 S   0.0   0.1   0:00.05 bash                                             (B[m[39;49m[K[H(B[mtop - 16:31:53 up  1:29,  1 user,  load average: 0.02, 0.01, 0.00(B[m[39;49m(B[m[39;49m[K
+
+
+
+
+[K
+
+(B[m      1 root      20   0   21664  12776   9508 S   0.0   0.2   0:00.71 systemd                                          (B[m[39;49m[K
+(B[m      2 root      20   0    2776   1924   1796 S   0.0   0.0   0:00.00 init-systemd(Ub                                  (B[m[39;49m[K
+(B[m      7 root      20   0    2776    132    132 S   0.0   0.0   0:00.00 init                                             (B[m[39;49m[K
+(B[m     52 root      19  -1   50448  16208  15104 S   0.0   0.2   0:00.47 systemd-journal                                  (B[m[39;49m[K
+(B[m     93 root      20   0   24388   6508   4900 S   0.0   0.1   0:00.48 systemd-udevd                                    (B[m[39;49m[K
+(B[m    107 systemd+  20   0   21452  11952   9760 S   0.0   0.2   0:00.20 systemd-resolve                                  (B[m[39;49m[K
+(B[m    108 systemd+  20   0   91020   6516   5668 S   0.0   0.1   0:00.19 systemd-timesyn                                  (B[m[39;49m[K
+(B[m    174 root      20   0    4236   2604   2372 S   0.0   0.0   0:00.02 cron                                             (B[m[39;49m[K
+(B[m    175 message+  20   0    9528   5152   4528 S   0.0   0.1   0:00.13 dbus-daemon                                      (B[m[39;49m[K
+(B[m    188 root      20   0   17976   8288   7272 S   0.0   0.1   0:00.15 systemd-logind                                   (B[m[39;49m[K
+(B[m    191 root      20   0 1755840  15940   9348 S   0.0   0.2   0:00.58 wsl-pro-service                                  (B[m[39;49m[K
+(B[m    211 root      20   0    3160   1076    992 S   0.0   0.0   0:00.01 agetty                                           (B[m[39;49m[K
+(B[m    215 syslog    20   0  222508   7200   4368 S   0.0   0.1   0:00.15 rsyslogd                                         (B[m[39;49m[K
+(B[m    217 root      20   0    3116   1228   1144 S   0.0   0.0   0:00.01 agetty                                           (B[m[39;49m[K
+(B[m    223 root      20   0  107008  22744  12952 S   0.0   0.3   0:00.12 unattended-upgr                                  (B[m[39;49m[K
+(B[m    311 root      20   0    6684   4464   3688 S   0.0   0.1   0:00.01 login                                            (B[m[39;49m[K
+(B[m    402 abhiram   20   0   20060  11252   9364 S   0.0   0.1   0:00.09 systemd                                          (B[m[39;49m[K
+(B[m    403 abhiram   20   0   21148   1728      0 S   0.0   0.0   0:00.00 (sd-pam)                                         (B[m[39;49m[K
+(B[m    416 abhiram   20   0    6056   4960   3452 S   0.0   0.1   0:00.01 bash                                             (B[m[39;49m[K
+(B[m    567 root      20   0    2784    212     80 S   0.0   0.0   0:00.00 SessionLeader                                    (B[m[39;49m[K
+(B[m    568 root      20   0    2784    216     80 S   0.0   0.0   0:00.04 Relay(569)                                       (B[m[39;49m[K
+(B[m    569 abhiram   20   0    6072   5312   3584 S   0.0   0.1   0:00.05 bash                                             (B[m[39;49m[K
+(B[m    590 abhiram   20   0    3144   1156   1064 S   0.0   0.0   0:00.04 script                                           (B[m[39;49m[K[H(B[mtop - 16:31:56 up  1:29,  1 user,  load average: 0.01, 0.01, 0.00(B[m[39;49m(B[m[39;49m[K
+
+%Cpu(s):(B[m[39;49m[1m  0.0 (B[m[39;49mus,(B[m[39;49m[1m  0.0 (B[m[39;49msy,(B[m[39;49m[1m  0.0 (B[m[39;49mni,(B[m[39;49m[1m 99.9 (B[m[39;49mid,(B[m[39;49m[1m  0.1 (B[m[39;49mwa,(B[m[39;49m[1m  0.0 (B[m[39;49mhi,(B[m[39;49m[1m  0.0 (B[m[39;49msi,(B[m[39;49m[1m  0.0 (B[m[39;49mst(B[m[39;49m(B[m (B[m[39;49m(B[m[39;49m[K
+MiB Mem :(B[m[39;49m[1m   7674.8 (B[m[39;49mtotal,(B[m[39;49m[1m   7129.8 (B[m[39;49mfree,(B[m[39;49m[1m    584.9 (B[m[39;49mused,(B[m[39;49m[1m    178.4 (B[m[39;49mbuff/cache(B[m[39;49m(B[m (B[m[39;49m(B[m    (B[m[39;49m(B[m[39;49m[K
+MiB Swap:(B[m[39;49m[1m   2048.0 (B[m[39;49mtotal,(B[m[39;49m[1m   2048.0 (B[m[39;49mfree,(B[m[39;49m[1m      0.0 (B[m[39;49mused.(B[m[39;49m[1m   7089.9 (B[m[39;49mavail Mem (B[m[39;49m(B[m[39;49m[K
+[K
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[H(B[mtop - 16:31:59 up  1:29,  1 user,  load average: 0.01, 0.01, 0.00(B[m[39;49m(B[m[39;49m[K
+
+%Cpu(s):(B[m[39;49m[1m  0.0 (B[m[39;49mus,(B[m[39;49m[1m  0.0 (B[m[39;49msy,(B[m[39;49m[1m  0.0 (B[m[39;49mni,(B[m[39;49m[1m100.0 (B[m[39;49mid,(B[m[39;49m[1m  0.0 (B[m[39;49mwa,(B[m[39;49m[1m  0.0 (B[m[39;49mhi,(B[m[39;49m[1m  0.0 (B[m[39;49msi,(B[m[39;49m[1m  0.0 (B[m[39;49mst(B[m[39;49m(B[m (B[m[39;49m(B[m[39;49m[K
+
+
+[K
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[H(B[mtop - 16:32:02 up  1:29,  1 user,  load average: 0.01, 0.01, 0.00(B[m[39;49m(B[m[39;49m[K
+
+
+
+
+[K
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[H(B[mtop - 16:32:05 up  1:30,  1 user,  load average: 0.01, 0.01, 0.00(B[m[39;49m(B[m[39;49m[K
+
+
+MiB Mem :(B[m[39;49m[1m   7674.8 (B[m[39;49mtotal,(B[m[39;49m[1m   7127.6 (B[m[39;49mfree,(B[m[39;49m[1m    587.1 (B[m[39;49mused,(B[m[39;49m[1m    178.4 (B[m[39;49mbuff/cache(B[m[39;49m(B[m (B[m[39;49m(B[m    (B[m[39;49m(B[m[39;49m[K
+MiB Swap:(B[m[39;49m[1m   2048.0 (B[m[39;49mtotal,(B[m[39;49m[1m   2048.0 (B[m[39;49mfree,(B[m[39;49m[1m      0.0 (B[m[39;49mused.(B[m[39;49m[1m   7087.7 (B[m[39;49mavail Mem (B[m[39;49m(B[m[39;49m[K
+[K
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[H(B[mtop - 16:32:08 up  1:30,  1 user,  load average: 0.01, 0.01, 0.00(B[m[39;49m(B[m[39;49m[K
+
+
+
+
+[K
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[H(B[mtop - 16:32:11 up  1:30,  1 user,  load average: 0.01, 0.01, 0.00(B[m[39;49m(B[m[39;49m[K
+
+
+MiB Mem :(B[m[39;49m[1m   7674.8 (B[m[39;49mtotal,(B[m[39;49m[1m   7127.5 (B[m[39;49mfree,(B[m[39;49m[1m    587.2 (B[m[39;49mused,(B[m[39;49m[1m    178.4 (B[m[39;49mbuff/cache(B[m[39;49m(B[m (B[m[39;49m(B[m    (B[m[39;49m(B[m[39;49m[K
+MiB Swap:(B[m[39;49m[1m   2048.0 (B[m[39;49mtotal,(B[m[39;49m[1m   2048.0 (B[m[39;49mfree,(B[m[39;49m[1m      0.0 (B[m[39;49mused.(B[m[39;49m[1m   7087.6 (B[m[39;49mavail Mem (B[m[39;49m(B[m[39;49m[K
+[K
+
+(B[m[1m    636 abhiram   20   0    9272   5308   3176 R   0.7   0.1   0:00.07 top                                              (B[m[39;49m[K
+(B[m      1 root      20   0   21664  12776   9508 S   0.0   0.2   0:00.71 systemd                                          (B[m[39;49m[K
+(B[m      2 root      20   0    2776   1924   1796 S   0.0   0.0   0:00.00 init-systemd(Ub                                  (B[m[39;49m[K
+(B[m      7 root      20   0    2776    132    132 S   0.0   0.0   0:00.00 init                                             (B[m[39;49m[K
+(B[m     52 root      19  -1   50448  16208  15104 S   0.0   0.2   0:00.47 systemd-journal                                  (B[m[39;49m[K
+(B[m     93 root      20   0   24388   6508   4900 S   0.0   0.1   0:00.48 systemd-udevd                                    (B[m[39;49m[K
+(B[m    107 systemd+  20   0   21452  11952   9760 S   0.0   0.2   0:00.20 systemd-resolve                                  (B[m[39;49m[K
+(B[m    108 systemd+  20   0   91020   6516   5668 S   0.0   0.1   0:00.19 systemd-timesyn                                  (B[m[39;49m[K
+(B[m    174 root      20   0    4236   2604   2372 S   0.0   0.0   0:00.02 cron                                             (B[m[39;49m[K
+(B[m    175 message+  20   0    9528   5152   4528 S   0.0   0.1   0:00.13 dbus-daemon                                      (B[m[39;49m[K
+(B[m    188 root      20   0   17976   8288   7272 S   0.0   0.1   0:00.15 systemd-logind                                   (B[m[39;49m[K
+(B[m    191 root      20   0 1755840  15940   9348 S   0.0   0.2   0:00.58 wsl-pro-service                                  (B[m[39;49m[K
+(B[m    211 root      20   0    3160   1076    992 S   0.0   0.0   0:00.01 agetty                                           (B[m[39;49m[K
+(B[m    215 syslog    20   0  222508   7200   4368 S   0.0   0.1   0:00.15 rsyslogd                                         (B[m[39;49m[K
+(B[m    217 root      20   0    3116   1228   1144 S   0.0   0.0   0:00.01 agetty                                           (B[m[39;49m[K
+(B[m    223 root      20   0  107008  22744  12952 S   0.0   0.3   0:00.12 unattended-upgr                                  (B[m[39;49m[K
+(B[m    311 root      20   0    6684   4464   3688 S   0.0   0.1   0:00.01 login                                            (B[m[39;49m[K
+(B[m    402 abhiram   20   0   20060  11252   9364 S   0.0   0.1   0:00.09 systemd                                          (B[m[39;49m[K
+(B[m    403 abhiram   20   0   21148   1728      0 S   0.0   0.0   0:00.00 (sd-pam)                                         (B[m[39;49m[K
+(B[m    416 abhiram   20   0    6056   4960   3452 S   0.0   0.1   0:00.01 bash                                             (B[m[39;49m[K
+(B[m    567 root      20   0    2784    212     80 S   0.0   0.0   0:00.00 SessionLeader                                    (B[m[39;49m[K
+(B[m    568 root      20   0    2784    216     80 S   0.0   0.0   0:00.04 Relay(569)                                       (B[m[39;49m[K
+(B[m    569 abhiram   20   0    6072   5312   3584 S   0.0   0.1   0:00.05 bash                                             (B[m[39;49m[K[H(B[mtop - 16:32:14 up  1:30,  1 user,  load average: 0.01, 0.01, 0.00(B[m[39;49m(B[m[39;49m[K
+
+
+
+
+[K
+
+(B[m      1 root      20   0   21664  12776   9508 S   0.0   0.2   0:00.71 systemd                                          (B[m[39;49m[K
+(B[m      2 root      20   0    2776   1924   1796 S   0.0   0.0   0:00.00 init-systemd(Ub                                  (B[m[39;49m[K
+(B[m      7 root      20   0    2776    132    132 S   0.0   0.0   0:00.00 init                                             (B[m[39;49m[K
+(B[m     52 root      19  -1   50448  16208  15104 S   0.0   0.2   0:00.47 systemd-journal                                  (B[m[39;49m[K
+(B[m     93 root      20   0   24388   6508   4900 S   0.0   0.1   0:00.48 systemd-udevd                                    (B[m[39;49m[K
+(B[m    107 systemd+  20   0   21452  11952   9760 S   0.0   0.2   0:00.20 systemd-resolve                                  (B[m[39;49m[K
+(B[m    108 systemd+  20   0   91020   6516   5668 S   0.0   0.1   0:00.19 systemd-timesyn                                  (B[m[39;49m[K
+(B[m    174 root      20   0    4236   2604   2372 S   0.0   0.0   0:00.02 cron                                             (B[m[39;49m[K
+(B[m    175 message+  20   0    9528   5152   4528 S   0.0   0.1   0:00.13 dbus-daemon                                      (B[m[39;49m[K
+(B[m    188 root      20   0   17976   8288   7272 S   0.0   0.1   0:00.15 systemd-logind                                   (B[m[39;49m[K
+(B[m    191 root      20   0 1755840  15940   9348 S   0.0   0.2   0:00.58 wsl-pro-service                                  (B[m[39;49m[K
+(B[m    211 root      20   0    3160   1076    992 S   0.0   0.0   0:00.01 agetty                                           (B[m[39;49m[K
+(B[m    215 syslog    20   0  222508   7200   4368 S   0.0   0.1   0:00.15 rsyslogd                                         (B[m[39;49m[K
+(B[m    217 root      20   0    3116   1228   1144 S   0.0   0.0   0:00.01 agetty                                           (B[m[39;49m[K
+(B[m    223 root      20   0  107008  22744  12952 S   0.0   0.3   0:00.12 unattended-upgr                                  (B[m[39;49m[K
+(B[m    311 root      20   0    6684   4464   3688 S   0.0   0.1   0:00.01 login                                            (B[m[39;49m[K
+(B[m    402 abhiram   20   0   20060  11252   9364 S   0.0   0.1   0:00.09 systemd                                          (B[m[39;49m[K
+(B[m    403 abhiram   20   0   21148   1728      0 S   0.0   0.0   0:00.00 (sd-pam)                                         (B[m[39;49m[K
+(B[m    416 abhiram   20   0    6056   4960   3452 S   0.0   0.1   0:00.01 bash                                             (B[m[39;49m[K
+(B[m    567 root      20   0    2784    212     80 S   0.0   0.0   0:00.00 SessionLeader                                    (B[m[39;49m[K
+(B[m    568 root      20   0    2784    216     80 S   0.0   0.0   0:00.04 Relay(569)                                       (B[m[39;49m[K
+(B[m    569 abhiram   20   0    6072   5312   3584 S   0.0   0.1   0:00.05 bash                                             (B[m[39;49m[K
+(B[m    590 abhiram   20   0    3144   1156   1064 S   0.0   0.0   0:00.04 script                                           (B[m[39;49m[K[H(B[mtop - 16:32:17 up  1:30,  1 user,  load average: 0.01, 0.01, 0.00(B[m[39;49m(B[m[39;49m[K
+
+
+MiB Mem :(B[m[39;49m[1m   7674.8 (B[m[39;49mtotal,(B[m[39;49m[1m   7129.5 (B[m[39;49mfree,(B[m[39;49m[1m    585.1 (B[m[39;49mused,(B[m[39;49m[1m    178.4 (B[m[39;49mbuff/cache(B[m[39;49m(B[m (B[m[39;49m(B[m    (B[m[39;49m(B[m[39;49m[K
+MiB Swap:(B[m[39;49m[1m   2048.0 (B[m[39;49mtotal,(B[m[39;49m[1m   2048.0 (B[m[39;49mfree,(B[m[39;49m[1m      0.0 (B[m[39;49mused.(B[m[39;49m[1m   7089.6 (B[m[39;49mavail Mem (B[m[39;49m(B[m[39;49m[K
+[K
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[H(B[mtop - 16:32:20 up  1:30,  1 user,  load average: 0.01, 0.00, 0.00(B[m[39;49m(B[m[39;49m[K
+
+%Cpu(s):(B[m[39;49m[1m  0.1 (B[m[39;49mus,(B[m[39;49m[1m  0.0 (B[m[39;49msy,(B[m[39;49m[1m  0.0 (B[m[39;49mni,(B[m[39;49m[1m 99.9 (B[m[39;49mid,(B[m[39;49m[1m  0.0 (B[m[39;49mwa,(B[m[39;49m[1m  0.0 (B[m[39;49mhi,(B[m[39;49m[1m  0.0 (B[m[39;49msi,(B[m[39;49m[1m  0.0 (B[m[39;49mst(B[m[39;49m(B[m (B[m[39;49m(B[m[39;49m[K
+MiB Mem :(B[m[39;49m[1m   7674.8 (B[m[39;49mtotal,(B[m[39;49m[1m   7129.5 (B[m[39;49mfree,(B[m[39;49m[1m    585.1 (B[m[39;49mused,(B[m[39;49m[1m    178.5 (B[m[39;49mbuff/cache(B[m[39;49m(B[m (B[m[39;49m(B[m    (B[m[39;49m(B[m[39;49m[K
+
+[K
+
+(B[m      1 root      20   0   21664  12776   9508 S   0.3   0.2   0:00.72 systemd                                          (B[m[39;49m[K
+(B[m    175 message+  20   0    9528   5152   4528 S   0.3   0.1   0:00.14 dbus-daemon                                      (B[m[39;49m[K
+(B[m    191 root      20   0 1755840  15940   9348 S   0.3   0.2   0:00.59 wsl-pro-service                                  (B[m[39;49m[K
+(B[m      2 root      20   0    2776   1924   1796 S   0.0   0.0   0:00.00 init-systemd(Ub                                  (B[m[39;49m[K
+(B[m      7 root      20   0    2776    132    132 S   0.0   0.0   0:00.00 init                                             (B[m[39;49m[K
+(B[m     52 root      19  -1   50448  16208  15104 S   0.0   0.2   0:00.47 systemd-journal                                  (B[m[39;49m[K
+(B[m     93 root      20   0   24388   6508   4900 S   0.0   0.1   0:00.48 systemd-udevd                                    (B[m[39;49m[K
+(B[m    107 systemd+  20   0   21452  11952   9760 S   0.0   0.2   0:00.20 systemd-resolve                                  (B[m[39;49m[K
+(B[m    108 systemd+  20   0   91020   6516   5668 S   0.0   0.1   0:00.19 systemd-timesyn                                  (B[m[39;49m[K
+(B[m    174 root      20   0    4236   2604   2372 S   0.0   0.0   0:00.02 cron                                             (B[m[39;49m[K
+(B[m    188 root      20   0   17976   8288   7272 S   0.0   0.1   0:00.15 systemd-logind                                   (B[m[39;49m[K
+
+
+
+
+
+
+
+
+
+
+
+[H(B[mtop - 16:32:23 up  1:30,  1 user,  load average: 0.01, 0.00, 0.00(B[m[39;49m(B[m[39;49m[K
+
+%Cpu(s):(B[m[39;49m[1m  0.0 (B[m[39;49mus,(B[m[39;49m[1m  0.0 (B[m[39;49msy,(B[m[39;49m[1m  0.0 (B[m[39;49mni,(B[m[39;49m[1m100.0 (B[m[39;49mid,(B[m[39;49m[1m  0.0 (B[m[39;49mwa,(B[m[39;49m[1m  0.0 (B[m[39;49mhi,(B[m[39;49m[1m  0.0 (B[m[39;49msi,(B[m[39;49m[1m  0.0 (B[m[39;49mst(B[m[39;49m(B[m (B[m[39;49m(B[m[39;49m[K
+
+
+[K
+
+(B[m      1 root      20   0   21664  12776   9508 S   0.0   0.2   0:00.72 systemd                                          (B[m[39;49m[K
+(B[m      2 root      20   0    2776   1924   1796 S   0.0   0.0   0:00.00 init-systemd(Ub                                  (B[m[39;49m[K
+(B[m      7 root      20   0    2776    132    132 S   0.0   0.0   0:00.00 init                                             (B[m[39;49m[K
+(B[m     52 root      19  -1   50448  16208  15104 S   0.0   0.2   0:00.47 systemd-journal                                  (B[m[39;49m[K
+(B[m     93 root      20   0   24388   6508   4900 S   0.0   0.1   0:00.48 systemd-udevd                                    (B[m[39;49m[K
+(B[m    107 systemd+  20   0   21452  11952   9760 S   0.0   0.2   0:00.20 systemd-resolve                                  (B[m[39;49m[K
+(B[m    108 systemd+  20   0   91020   6516   5668 S   0.0   0.1   0:00.19 systemd-timesyn                                  (B[m[39;49m[K
+(B[m    174 root      20   0    4236   2604   2372 S   0.0   0.0   0:00.02 cron                                             (B[m[39;49m[K
+(B[m    175 message+  20   0    9528   5152   4528 S   0.0   0.1   0:00.14 dbus-daemon                                      (B[m[39;49m[K
+(B[m    188 root      20   0   17976   8288   7272 S   0.0   0.1   0:00.15 systemd-logind                                   (B[m[39;49m[K
+(B[m    191 root      20   0 1755840  15940   9348 S   0.0   0.2   0:00.59 wsl-pro-service                                  (B[m[39;49m[K
+
+
+
+
+
+
+
+
+
+
+
+[H(B[mtop - 16:32:26 up  1:30,  1 user,  load average: 0.01, 0.00, 0.00(B[m[39;49m(B[m[39;49m[K
+
+%Cpu(s):(B[m[39;49m[1m  0.0 (B[m[39;49mus,(B[m[39;49m[1m  0.0 (B[m[39;49msy,(B[m[39;49m[1m  0.0 (B[m[39;49mni,(B[m[39;49m[1m 99.9 (B[m[39;49mid,(B[m[39;49m[1m  0.1 (B[m[39;49mwa,(B[m[39;49m[1m  0.0 (B[m[39;49mhi,(B[m[39;49m[1m  0.0 (B[m[39;49msi,(B[m[39;49m[1m  0.0 (B[m[39;49mst(B[m[39;49m(B[m (B[m[39;49m(B[m[39;49m[K
+MiB Mem :(B[m[39;49m[1m   7674.8 (B[m[39;49mtotal,(B[m[39;49m[1m   7127.5 (B[m[39;49mfree,(B[m[39;49m[1m    587.1 (B[m[39;49mused,(B[m[39;49m[1m    178.5 (B[m[39;49mbuff/cache(B[m[39;49m(B[m (B[m[39;49m(B[m    (B[m[39;49m(B[m[39;49m[K
+MiB Swap:(B[m[39;49m[1m   2048.0 (B[m[39;49mtotal,(B[m[39;49m[1m   2048.0 (B[m[39;49mfree,(B[m[39;49m[1m      0.0 (B[m[39;49mused.(B[m[39;49m[1m   7087.6 (B[m[39;49mavail Mem (B[m[39;49m(B[m[39;49m[K
+[K
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[?1l>[31;1H
+[?12l[?25h[K[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mdf -h[27mdf -h
+[?2004lFilesystem      Size  Used Avail Use% Mounted on
+none            3.8G     0  3.8G   0% /usr/lib/modules/5.15.167.4-microsoft-standard-WSL2
+none            3.8G  4.0K  3.8G   1% /mnt/wsl
+drivers         346G  101G  246G  30% /usr/lib/wsl/drivers
+/dev/sdc       1007G  1.3G  955G   1% /
+none            3.8G   84K  3.8G   1% /mnt/wslg
+none            3.8G     0  3.8G   0% /usr/lib/wsl/lib
+rootfs          3.8G  2.4M  3.8G   1% /init
+none            3.8G  524K  3.8G   1% /run
+none            3.8G     0  3.8G   0% /run/lock
+none            3.8G     0  3.8G   0% /run/shm
+tmpfs           4.0M     0  4.0M   0% /sys/fs/cgroup
+none            3.8G   76K  3.8G   1% /mnt/wslg/versions.txt
+none            3.8G   76K  3.8G   1% /mnt/wslg/doc
+C:\             346G  101G  246G  30% /mnt/c
+D:\              98G  951M   97G   1% /mnt/d
+tmpfs           768M   16K  768M   1% /run/user/1000
+[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ [7mfree -m[27mfree -m
+[?2004l               total        used        free      shared  buff/cache   available
+Mem:            7674         587        7126           3         178        7087
+Swap:           2048           0        2048
+[?2004h]0;abhiram@TIGER06666: ~[01;32mabhiram@TIGER06666[00m:[01;34m~[00m$ exit
+[?2004lexit
+
+Script done on 2025-03-20 16:33:05+00:00 [COMMAND_EXIT_CODE="0"]
